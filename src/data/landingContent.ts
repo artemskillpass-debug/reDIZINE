@@ -11,8 +11,8 @@ export const HERO_CTA_PRIMARY = 'Запросить демо'
 
 export const HERO_CTA_SECONDARY = 'Узнать больше'
 
-/** Референс из Stitch: проект `14917972156919905205`, экран SkillPass SaaS dashboard (скрин в `public/hero-skillpass-stitch.png`). */
-export const HERO_IMAGE = '/hero.png'
+/** Hero-иллюстрация: `public/hero.webp` (оптимизация: `npm run optimize:images`). */
+export const HERO_IMAGE = '/hero.webp'
 
 /** Бегущая строка логотипов под Hero (ассеты: `public/pitch/partners` → MWP `MWP/public/pitch/partners`). */
 export const PARTNERS_MARQUEE_TITLE = 'С нами уже работают'

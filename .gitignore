@@ -12,9 +12,6 @@ dist
 dist-ssr
 *.local
 
-# Отдельный проект / артефакты — только корень reDizine в репозитории
-/MWP/
-
 # Cursor MCP (may contain API keys)
 .cursor/mcp.json
 
@@ -28,3 +25,5 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+.vercel
