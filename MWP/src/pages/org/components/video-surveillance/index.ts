@@ -1,6 +1,0 @@
-export { default as VideoSurveillanceCategoriesSidebar } from './VideoSurveillanceCategoriesSidebar'
-export { default as VideoSurveillanceJournalForm } from './VideoSurveillanceJournalForm'
-export { default as VideoSurveillanceJournalHeader } from './VideoSurveillanceJournalHeader'
-export { default as VideoSurveillanceFieldsGrid } from './VideoSurveillanceFieldsGrid'
-export { default as VideoSurveillanceServiceTable } from './VideoSurveillanceServiceTable'
-export { default as VideoSurveillanceEntryModal } from './VideoSurveillanceEntryModal'
