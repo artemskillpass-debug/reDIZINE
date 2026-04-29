@@ -1,0 +1,1716 @@
+{
+  "common": {
+    "appName": "SkillPass",
+    "appTagline": "Corporate learning and compliance management platform",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "import": "Import",
+    "download": "Download",
+    "upload": "Upload",
+    "view": "View",
+    "close": "Close",
+    "confirm": "Confirm",
+    "success": "Success",
+    "error": "Error",
+    "required": "Required field",
+    "time": {
+      "secondsAgo": "{{count}} seconds ago",
+      "secondsAgo_one": "{{count}} second ago",
+      "minutesAgo": "{{count}} minutes ago",
+      "minutesAgo_one": "{{count}} minute ago",
+      "hoursAgo": "{{count}} hours ago",
+      "hoursAgo_one": "{{count}} hour ago",
+      "daysAgo": "{{count}} days ago",
+      "daysAgo_one": "{{count}} day ago"
+    }
+  },
+  
+  "landing": {
+    "hero": {
+      "badge": "Trusted by 500+ companies",
+      "title": "Manage learning and compliance",
+      "titleConfidence": "with confidence",
+      "subtitle": "SkillPass helps companies train employees, conduct testing and ensure compliance with regulatory requirements",
+      "ctaPrimary": "Request a demo",
+      "ctaSecondary": "Learn More",
+      "footer": "Free consultation • Fast integration • 24/7 Support"
+    },
+    "navigation": {
+      "howItWorks": "How it works",
+      "courses": "Training",
+      "about": "About Us",
+      "login": "Login",
+      "requestAccess": "Request a demo",
+      "dashboard": "Dashboard"
+    },
+    "courses": {
+      "title": "Our Training",
+      "subtitle": "Full range of courses for your employees' development",
+      "buy": "Buy",
+      "free": "Free",
+      "list": {
+        "course1": {
+          "title": "Anti-Corruption System",
+          "category": "Anti-Corruption",
+          "description": "Law of the Republic of Kazakhstan dated 18.11.2015 No. 410",
+          "fullDescription": "Law of the Republic of Kazakhstan dated 18.11.2015 No. 410"
+        },
+        "course2": {
+          "title": "Counter-Terrorism Security",
+          "category": "Counter-Terrorism",
+          "description": "According to Law of the Republic of Kazakhstan No. 416 and Order of the Ministry of Education and Science No. 117",
+          "fullDescription": "According to Law of the Republic of Kazakhstan No. 416 and Order of the Ministry of Education and Science No. 117, owners and managers are required to conduct anti-terrorism security training for personnel at all vulnerable facilities, including schools, hospitals, shopping and entertainment centers, theaters and administrative buildings. Fine Article 425 of the Code of Administrative Offenses of the Republic of Kazakhstan - from 100 to 1,000 MCI"
+        },
+        "course3": {
+          "title": "Safety and Labor Protection",
+          "category": "Labor Protection",
+          "description": "Article 180 of the Labor Code of the Republic of Kazakhstan Requirements for labor protection and employee safety",
+          "fullDescription": "Article 180 of the Labor Code of the Republic of Kazakhstan Requirements for labor protection and safety are mandatory for all employers and employees in the territory of the Republic of Kazakhstan. Fine Article 93 of the Code of Administrative Offenses of the Republic of Kazakhstan - from 20 to 240 MCI"
+        },
+        "course4": {
+          "title": "Bullying",
+          "category": "Bullying",
+          "description": "According to paragraph 4 of the Order of the Minister of Education of the Republic of Kazakhstan",
+          "fullDescription": "According to paragraph 4 of the Order of the Minister of Education of the Republic of Kazakhstan dated December 21, 2022 No. 506 On approval of the Rules for the prevention of child bullying (bullying)"
+        },
+        "course5": {
+          "title": "Civil Defense",
+          "category": "Civil Defense",
+          "description": "Law No. 188-U of the Republic of Kazakhstan",
+          "fullDescription": "Law No. 188-U of the Republic of Kazakhstan"
+        },
+        "course6": {
+          "title": "Inclusivity",
+          "category": "Accessibility for People with Disabilities",
+          "description": "Resolution of the Government of the Republic of Kazakhstan No. 326 dated 28.05.2019 Ensuring accessibility",
+          "fullDescription": "Resolution of the Government of the Republic of Kazakhstan No. 326 dated 28.05.2019 Ensuring accessibility is mandatory for all facilities of social, transport, cultural and commercial infrastructure. Fine Article 425 of the Code of Administrative Offenses of the Republic of Kazakhstan - from 20 to 600 MCI"
+        },
+        "course7": {
+          "title": "Cybersecurity",
+          "category": "Cybersecurity",
+          "description": "«Fundamentals of Cybersecurity», aimed at forming basic knowledge",
+          "fullDescription": "«Fundamentals of Cybersecurity», aimed at forming digital hygiene, developing safe behavior skills on the Internet, preventing cyber threats and protecting personal data both in educational and professional environments. The section was developed taking into account the legislation of the Republic of Kazakhstan, recommendations of international organizations (ITU, ENISA, CIS, ISO/IEC 27001) and current trends in the field of information security."
+        },
+        "course8": {
+          "title": "Paramedic",
+          "category": "Paramedic",
+          "description": "In accordance with paragraph 19, Article 23 of the Labor Code of the Republic of Kazakhstan, the employer is obliged to provide assistance",
+          "fullDescription": "In accordance with paragraph 19, Article 23 of the Labor Code of the Republic of Kazakhstan, the employer is obliged to take measures to prevent risks in workplaces and technological processes, conduct preventive work taking into account industrial and scientific and technical progress. By Order of the Ministry of Health of the Republic of Kazakhstan dated December 15, 2020 No. ҚР DSM-269/2020, the «Rules for providing first aid by persons without medical education» were approved (hereinafter - the Order). According to paragraph 3 of the Order, first aid is provided by persons without medical education, including those who have undergone appropriate training, trained in first aid skills (first aid is a set of urgent basic measures to save a person's life and prevent complications in emergency conditions, carried out at the scene of the incident. Paragraph 8 defines the contingent of persons without medical education subject to mandatory first aid courses (employees of educational organizations; healthcare organizations without medical education, etc.). From paragraph 9 of the Order it follows that training of employees of the organization (enterprise) to provide first aid to victims is provided by the employer. At the same time, newly hired persons undergo training no later than one month after employment and with a frequency of once every 3 years. Training in first aid skills is conducted at the expense of budget funds, the employer or citizens' own funds (paragraph 13 of the Order)."
+        },
+        "course9": {
+          "title": "Fire Safety Technical Minimum",
+          "category": "Fire Safety",
+          "description": "Order of the Ministry of Internal Affairs of the Republic of Kazakhstan No. 777 Training in fire safety technical minimum",
+          "fullDescription": "Order of the Ministry of Internal Affairs of the Republic of Kazakhstan No. 777 Training in fire safety technical minimum is conducted regardless of the direction of activity. Fine Article 410 of the Code of Administrative Offenses of the Republic of Kazakhstan - from 5 to 300 MCI"
+        },
+        "course10": {
+          "title": "Industrial Safety",
+          "category": "Industrial Safety",
+          "description": "According to Article 79 of the Law of the Republic of Kazakhstan «On Civil Protection»",
+          "fullDescription": "According to Article 79 of the Law of the Republic of Kazakhstan «On Civil Protection» dated April 11, 2014 No. 188-V, as well as the Rules for training, retraining and knowledge testing of specialists and workers in the field of industrial safety, approved by order of the Minister of Emergency Situations of the Republic of Kazakhstan dated July 9, 2021 No. 332, specialists and workers employed at hazardous production facilities are required to undergo appropriate training and knowledge testing in organizations that have a certificate for the right to training."
+        },
+        "course11": {
+          "title": "Sanitary and Epidemiological Safety",
+          "category": "SEZ",
+          "description": "Order of the Ministry of Energy of the Republic of Kazakhstan KР DSM-195/2020 Training on sanitary standards",
+          "fullDescription": "Order of the Ministry of Health of the Republic of Kazakhstan No. ҚР DSM-195/2020 Training on sanitary standards is mandatory for decreed groups of workers in medicine, education, catering, utilities and social services. Fine Article 425 of the Code of Administrative Offenses of the Republic of Kazakhstan - from 20 to 2,000 MCI"
+        },
+        "course12": {
+          "title": "Conciliation Commission",
+          "category": "Conciliation Commission",
+          "description": "Article 159 of the Labor Code of the Republic of Kazakhstan",
+          "fullDescription": "Article 159 of the Labor Code of the Republic of Kazakhstan"
+        },
+        "course13": {
+          "title": "Electrical Safety",
+          "category": "Electrical Safety",
+          "description": "In accordance with the orders of the Ministry of Energy of the Republic of Kazakhstan",
+          "fullDescription": "In accordance with the orders of the Ministry of Energy of the Republic of Kazakhstan: No. 222 dated March 19, 2015 «On approval of the Rules for technical safety during operation of consumer electrical installations», No. 253 dated March 31, 2015 «On approval of the Rules for technical safety during operation of electrical installations» and No. 234 dated March 26, 2015 «On approval of the Rules for working with personnel in energy organizations», the employer is obliged to organize timely training, internship and knowledge testing of workers who have access to maintenance, operation and repair of electrical installations. According to the specified regulatory legal acts, only persons who have undergone appropriate theoretical and practical training, successfully passed the exam (knowledge test) in the prescribed manner, and have a certificate of assignment of an electrical safety group are allowed to work independently in electrical installations."
+        }
+      },
+      "modal": {
+        "title": "Course Information",
+        "courseInfo": "What's included in the course:",
+        "feature1": "Full access to course materials",
+        "feature2": "Interactive lessons and practical assignments",
+        "feature3": "Certificate of completion",
+        "feature4": "Instructor support",
+        "feature5": "12 months access",
+        "price": "Course price:",
+        "cancel": "Cancel",
+        "confirmPurchase": "Confirm Purchase"
+      },
+      "form": {
+        "title": "Course Application Form",
+        "selectedCourse": "Selected course:",
+        "price": "Price:",
+        "successTitle": "Application successfully submitted!",
+        "successMessage": "Our specialist will contact you shortly.",
+        "organizationData": "Organization Data",
+        "organizationName": "Full organization name",
+        "bin": "BIN",
+        "legalAddress": "Legal address",
+        "actualAddress": "Actual address",
+        "bankDetails": "Bank Details",
+        "iban": "Settlement account (IBAN)",
+        "bankName": "Bank name",
+        "bik": "BIC",
+        "contactPerson": "Contact Person",
+        "contactName": "Full Name",
+        "position": "Position",
+        "phone": "Phone",
+        "email": "Email",
+        "additionalData": "Additional Data",
+        "employeesCount": "Number of employees",
+        "comment": "Comments / Wishes",
+        "commentPlaceholder": "Tell us about your training needs...",
+        "characters": "characters",
+        "submit": "Submit Application",
+        "submitting": "Submitting...",
+        "cancel": "Cancel",
+        "optional": "Optional",
+        "errors": {
+          "required": "Required field",
+          "min3": "Minimum 3 characters",
+          "min5": "Minimum 5 characters",
+          "bin12": "BIN must contain exactly 12 digits",
+          "ibanKZ": "IBAN must start with KZ",
+          "iban20": "IBAN must contain exactly 20 characters",
+          "ibanFormat": "Invalid IBAN format",
+          "bikLength": "BIC must contain 8 or 9 characters",
+          "bikFormat": "Only uppercase Latin letters and digits",
+          "phone11": "Phone must contain 11 digits",
+          "phoneStart": "Phone must start with 8 or 7",
+          "emailInvalid": "Enter a valid email",
+          "employeesMax": "Maximum 50000 employees",
+          "commentMax": "Maximum 500 characters",
+          "onlyText": "Only text, digits and quotes",
+          "onlyLetters": "Only letters and spaces",
+          "submitError": "Error submitting application"
+        },
+        "successAlert": "Application submitted"
+      }
+    },
+    "howItWorks": {
+      "title": "How SkillPass Works",
+      "subtitle": "Three simple steps for effective learning management",
+      "step1": {
+        "title": "Setup",
+        "description": "Create an organization, invite employees, and assign courses"
+      },
+      "step2": {
+        "title": "Learning",
+        "description": "Employees complete courses and take tests in a user-friendly interface"
+      },
+      "step3": {
+        "title": "Reporting",
+        "description": "Get detailed reports and ensure full compliance audit"
+      }
+    },
+    "benefits": {
+      "title": "Why SkillPass",
+      "subtitle": "Powerful tools for effective learning management",
+      "benefit1": {
+        "title": "Electronic Signatures",
+        "description": "Secure confirmation of learning completion with legal force"
+      },
+      "benefit2": {
+        "title": "Logs",
+        "description": "A complete history of all activities and the results of mandatory training"
+      },
+      "benefit3": {
+        "title": "Centralized Management",
+        "description": "Single platform for all training programs and documents"
+      },
+      "benefit4": {
+        "title": "Reports & Analytics",
+        "description": "Detailed statistics and data export for reporting"
+      }
+    },
+    "industries": {
+      "title": "Industries",
+      "subtitle": "Solutions for your industry",
+      "construction": "Construction",
+      "energy": "Energy",
+      "healthcare": "Healthcare",
+      "government": "Government",
+      "education": "Education",
+      "transport": "Transport",
+      "manufacturing": "Manufacturing"
+    },
+    "features": {
+      "title": "Platform Features",
+      "learning": {
+        "title": "Learning Management",
+        "description": "Create and assign courses, track progress, issue certificates"
+      },
+      "signatures": {
+        "title": "Electronic Signatures",
+        "description": "Legally binding electronic signatures for documents and completion"
+      },
+      "compliance": {
+        "title": "Reports & Compliance",
+        "description": "Automatic report generation for inspections and audits"
+      },
+      "security": {
+        "title": "Data Security",
+        "description": "Encryption, access control, and GDPR/152-FZ compliance"
+      }
+    },
+    "about": {
+      "title": "About Us",
+      "subtitle": "Learn more about SkillPass platform and our team",
+      "badge": "About Company",
+      "heading": "Get to know us",
+      "headingHighlight": "better",
+      "description": "We create a platform that makes corporate training fast, convenient, and fully digital. Our team combines expertise in technology, design, and educational processes, so companies can train employees without unnecessary bureaucracy and time costs. We build a service that helps businesses grow and people develop.",
+      "stats": {
+        "hrTime": "HR Time Savings",
+        "control": "Control of Instruction Completion",
+        "access": "24/7 Learning Access"
+      },
+      "items": {
+        "item1": {
+          "title": "Who We Are",
+          "description": "SkillPass is a digital platform for employee training and mandatory instruction completion. We automate training, exam, and journal management processes, helping companies save time and improve execution control."
+        },
+        "item2": {
+          "title": "Our Team",
+          "description": "A team of developers, designers, and training specialists works on the platform, improving the product daily. We create simple and effective tools focused on real business tasks."
+        },
+        "item3": {
+          "title": "Our Values",
+          "description": "We build our service on principles of transparency, reliability, and technological excellence. Care for client data, ease of use, and operational stability are our key priorities."
+        },
+        "item4": {
+          "title": "What We Do",
+          "description": "We help organizations conduct online training, testing, process electronic signatures, and maintain digital instruction journals. SkillPass reduces paperwork, speeds up processes, and makes training fully controllable."
+        },
+        "item5": {
+          "title": "Trusted By",
+          "description": "Companies choose SkillPass for data security, service stability, and employee convenience. We ensure information protection and compliance with modern corporate training requirements."
+        }
+      }
+    },
+    "cta": {
+      "title": "About Us",
+      "subtitle": "SkillPass is a leading platform for corporate training and compliance management in Kazakhstan",
+      "description": "We help companies effectively train employees, ensure regulatory compliance, and improve team professional level. Our platform combines modern learning technologies with deep understanding of local legislation.",
+      "mission": "Our Mission",
+      "missionText": "Make corporate training accessible, effective, and compliant with all regulatory requirements for companies of any size.",
+      "values": "Our Values",
+      "value1": {
+        "title": "Quality",
+        "description": "We strive for the highest quality in all aspects of our work"
+      },
+      "value2": {
+        "title": "Innovation",
+        "description": "Constantly developing and implementing new technologies to improve the learning process"
+      },
+      "value3": {
+        "title": "Reliability",
+        "description": "We guarantee stable platform operation and protection of our clients' data"
+      },
+      "value4": {
+        "title": "Support",
+        "description": "We provide professional support at every stage of work"
+      },
+      "contactTitle": "Contact Us",
+      "button": "Request Demo",
+      "contactInfo": "Contact Information",
+      "contactPerson": "Contact Person",
+      "phone": "Phone",
+      "email": "Email"
+    },
+    "footer": {
+      "description": "Platform for managing training and ensuring regulatory compliance. We help companies effectively train employees and comply with legal requirements.",
+      "followUs": "Follow us:",
+      "navigation": "Navigation",
+      "company": "Company",
+      "about": "About Us",
+      "careers": "Careers",
+      "support": "Support",
+      "help": "Help",
+      "privacy": "Privacy",
+      "terms": "Terms of Use",
+      "contacts": "Contacts",
+      "address": "Almaty, Abisha Kekilbayuly St. 34",
+      "workingHours": "Mon-Fri: 9:00 - 18:00",
+      "copyright": "All rights reserved."
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Login to SkillPass",
+      "subtitle": "Welcome back",
+      "email": "Email",
+      "password": "Password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot password?",
+      "submit": "Login",
+      "noAccount": "Don't have an account?",
+      "waitingApproval": "Please wait for approval of your request",
+      "recaptchaNotice": "This site is protected by reCAPTCHA and the Google <privacy>Privacy Policy</privacy> and <terms>Terms of Service</terms> apply."
+    },
+    "register": {
+      "title": "Register",
+      "subtitle": "Create an account to participate",
+      "name": "Name",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "organization": "Organization",
+      "submit": "Register",
+      "haveAccount": "Already have an account?",
+      "byRegistering": "By registering, you agree to our terms of use"
+    },
+    "reset": {
+      "title": "Reset Password",
+      "subtitle": "Enter your email to receive instructions",
+      "email": "Email",
+      "submit": "Send Instructions",
+      "backToLogin": "Back to Login"
+    },
+    "updatePassword": {
+      "title": "Update Password",
+      "subtitle": "Enter new password",
+      "newPassword": "New Password",
+      "confirmPassword": "Confirm Password",
+      "submit": "Save Password"
+    }
+  },
+  "accessRequest": {
+    "title": "Request Access to SkillPass",
+    "subtitle": "Fill out the form and we'll contact you",
+    "name": "Your name",
+    "email": "Email",
+    "phone": "Phone number",
+    "phonePlaceholder": "+7 (999) 123-45-67",
+    "organization": "Organization",
+    "comment": "Comment (optional)",
+    "submit": "Submit Request",
+    "success": {
+      "title": "Request Submitted",
+      "message": "We've received your request and will contact you soon"
+    }
+  },
+  "footer": {
+    "description": "Corporate learning and compliance management platform",
+    "company": "Company",
+    "about": "About Us",
+    "careers": "Careers",
+    "blog": "Blog",
+    "contact": "Contact",
+    "product": "Product",
+    "features": "Features",
+    "pricing": "Pricing",
+    "roadmap": "Roadmap",
+    "support": "Support",
+    "helpCenter": "Help Center",
+    "documentation": "Documentation",
+    "api": "API",
+    "legal": "Legal",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "security": "Security",
+    "copyright": "© {{year}} SkillPass. All rights reserved.",
+    "language": "Language",
+    "theme": "Theme"
+  },
+  "pricing": {
+    "title": "Choose a Plan",
+    "subtitle": "Flexible pricing for companies of any size",
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "price": "250 000 ₸",
+        "period": "per month",
+        "description": "For companies up to 15 employees",
+        "features": {
+          "employees": "Up to 15 employees",
+          "courses": "Access to courses",
+          "reporting": "Basic reporting",
+          "support": "Email support",
+          "updates": "Updates"
+        },
+        "cta": "Get Started"
+      },
+      "business": {
+        "name": "Business",
+        "price": "from 400 000 ₸",
+        "period": "per month",
+        "description": "For companies from 15 to 100 employees",
+        "features": {
+          "employees": "From 15 to 100 employees",
+          "courses": "Access to 13 courses",
+          "analytics": "Advanced analytics",
+          "support": "Priority support",
+          "allStarter": "Everything in Starter plan"
+        },
+        "cta": "Get Started",
+        "popular": "Popular"
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "price": "Custom",
+        "description": "For companies with 100+ employees",
+        "customConditions": "Custom conditions for your company",
+        "premium": "Premium",
+        "cta": "Contact Us"
+      }
+    },
+    "contact": {
+      "title": "Contact Information",
+      "email": "Email",
+      "phone": "Phone"
+    }
+  },
+  "solutions": {
+    "title": "Solutions for Your Business",
+    "subtitle": "Ready-made training and compliance packages for various industries",
+    "items": {
+      "training": {
+        "title": "Staff Training",
+        "description": "Corporate training and employee development management"
+      },
+      "safety": {
+        "title": "Occupational Safety",
+        "description": "Training on occupational safety and health requirements"
+      },
+      "compliance": {
+        "title": "Audit and Compliance",
+        "description": "Ensuring regulatory compliance"
+      },
+      "itSecurity": {
+        "title": "IT Security",
+        "description": "Cybersecurity and data protection training"
+      },
+      "fireSafety": {
+        "title": "Fire Safety",
+        "description": "Fire safety and evacuation training"
+      },
+      "antiterror": {
+        "title": "Counter-terrorism",
+        "description": "Anti-terrorism protection requirements"
+      }
+    },
+    "more": "Learn More",
+    "notFound": "Can't find the right solution? We can create a custom package for your organization",
+    "contact": "Contact Us"
+  },
+  "resources": {
+    "title": "Resources",
+    "subtitle": "Useful materials, guides and news from SkillPass",
+    "categories": {
+      "all": "All",
+      "articles": "Articles",
+      "checklists": "Checklists",
+      "templates": "Templates",
+      "news": "News",
+      "guide": "Guide"
+    },
+    "items": {
+      "gettingStarted": {
+        "title": "How to Get Started with SkillPass",
+        "description": "Step-by-step guide to setting up your organization",
+        "type": "Article"
+      },
+      "safetyChecklist": {
+        "title": "Occupational Safety Checklist",
+        "description": "List of mandatory courses for manufacturing companies",
+        "type": "Checklist"
+      },
+      "updates": {
+        "title": "Platform Updates: January 2024",
+        "description": "New features and improvements",
+        "type": "News"
+      },
+      "trainingPlan": {
+        "title": "Annual Training Plan Template",
+        "description": "Ready-made template for corporate training planning",
+        "type": "Template"
+      },
+      "signatures": {
+        "title": "Best Practices: Electronic Signatures",
+        "description": "Recommendations for using electronic signatures",
+        "type": "Article"
+      },
+      "reporting": {
+        "title": "Reporting and Compliance",
+        "description": "How to effectively organize compliance reporting",
+        "type": "Guide"
+      }
+    },
+    "readingTime": "min"
+  },
+  "dashboardLayout": {
+    "menu": {
+      "sa": {
+        "marketplace": "Marketplace",
+        "organizations": "Organizations",
+        "companies": "Companies",
+        "courses": "Courses",
+        "users": "Users",
+        "accessRequests": "Access Requests"
+      },
+      "org": {
+        "marketplace": "Marketplace",
+        "employees": "Employees",
+        "assignments": "Assignments",
+        "courses": "Courses",
+        "checkup": "Checklist",
+        "results": "Results",
+        "schedule": "Calendar",
+        "statistics": "Statistics",
+        "reports": "Reports",
+        "journals": "Journals"
+      },
+      "employee": {
+        "myCourses": "My Courses",
+        "journal": "Journal",
+        "courses": "Courses"
+      }
+    },
+    "profile": "Profile",
+    "settings": "Settings",
+    "searchPlaceholder": "Search...",
+    "quickAdd": "Quick Add",
+    "superAdmin": "Super Admin",
+    "orgAdmin": "Org Admin",
+    "employee": "Employee",
+    "notifications": {
+      "title": "Notifications",
+      "pendingCount": "{{count}} pending requests",
+      "pendingCount_one": "{{count}} pending request",
+      "pendingCount_other": "{{count}} pending requests",
+      "noPending": "No pending requests",
+      "empty": "No notifications",
+      "pending": "Pending",
+      "viewAll": "View All",
+      "marketplaceRequest": "Marketplace Request"
+    }
+  },
+  "dashboard": {
+    "superAdmin": {
+      "welcome": "Welcome back, {{name}}!",
+      "welcomeAdmin": "Welcome back, Admin!",
+      "overview": "Here's a high-level overview of the SkillPass platform.",
+      "stats": {
+        "totalOrganizations": "Total Organizations",
+        "activeOrganizations": "Active Organizations",
+        "newOrganizations": "New Organizations",
+        "pendingApplications": "Pending Applications"
+      },
+      "change": {
+        "thisMonth": "this month",
+        "today": "today"
+      },
+      "platformGrowth": {
+        "title": "Platform Growth",
+        "subtitle": "{{count}} New Organizations +{{percentage}}%",
+        "timeframe": "Last 30 Days"
+      },
+      "recentActivity": {
+        "title": "Recent Activity",
+        "subtitle": "Latest actions on the platform.",
+        "viewAll": "View All Activity",
+        "noActivity": "No activity",
+        "loading": "Loading...",
+        "organizationCreated": "New organization '{{name}}' was created.",
+        "applicationCreated": "New organization application '{{name}}' was created."
+      }
+    },
+    "orgAdmin": {
+      "title": "Organization Admin Dashboard",
+      "subtitle": "Monitor your team and courses in one place.",
+      "addEmployee": "+ Add Employee",
+      "tabs": {
+        "overview": "Overview",
+        "courses": "Courses",
+        "employees": "Employees",
+        "risks": "Risks",
+        "activity": "Activity"
+      },
+      "stats": {
+        "employees": "Employees",
+        "courses": "Courses",
+        "completed": "Completed",
+        "inProgress": "In Progress",
+        "totalEmployees": "Total Employees",
+        "activeEmployees": "Active Employees",
+        "totalCourses": "Total Courses",
+        "totalAssignments": "Total Assignments",
+        "completedAssignments": "Completed Assignments",
+        "inProgressAssignments": "In Progress",
+        "notStartedAssignments": "Not Started",
+        "averageProgress": "Average Progress",
+        "employeesNotCompleted": "Employees Not Completed Training"
+      },
+      "errors": {
+        "notAuthorized": "User not authorized",
+        "organizationNotFound": "Organization not found",
+        "employeesLoadError": "Failed to load employees",
+        "assignmentsLoadError": "Failed to load course assignments",
+        "loadError": "Error loading data",
+        "retry": "Retry loading"
+      },
+      "labels": {
+        "noName": "No name",
+        "noTitle": "No title",
+        "justNow": "just now",
+        "minutesAgo": "{{count}} min. ago",
+        "hoursAgo": "{{count}} h. ago",
+        "daysAgo": "{{count}} d. ago"
+      },
+      "cards": {
+        "employees": {
+          "title": "Employees",
+          "description": "Click to go to detailed employee statistics."
+        },
+        "availableCourses": {
+          "title": "Available Courses",
+          "description": "Click to view courses and employee progress."
+        },
+        "overview": {
+          "employees": {
+            "label": "Employees",
+            "hint": "Active in 14 days: {{count}}"
+          },
+          "courses": {
+            "label": "Courses",
+            "hint": "Assignments: {{count}}"
+          },
+          "completed": {
+            "label": "Completed",
+            "hint": "Average progress: {{percent}}%"
+          },
+          "notCompleted": {
+            "label": "NOT COMPLETED",
+            "hint": "{{notCompleted}} out of {{total}} employees have not completed training"
+          }
+        },
+        "employeesTab": {
+          "totalEmployees": "Total Employees",
+          "activeIn14Days": "Active in 14 days: {{count}}",
+          "courseAssignments": "Course Assignments",
+          "averageProgress": "Average progress: {{percent}}%",
+          "completed": "Completed",
+          "inProgress": "In Progress: {{count}}",
+          "notStarted": "Not Started",
+          "useCoursesTab": "Use the \"Courses\" tab to assign training."
+        }
+      },
+      "welcome": {
+        "title": "Welcome!",
+        "description": "Use the tabs above to see detailed summaries of courses, employees, risks, and activity."
+      },
+      "coursesTab": {
+        "noCourses": "No assigned courses yet. Assign a course to employees to see progress.",
+        "title": "Course Showcase",
+        "subtitle": "Leaders in progress within the organization.",
+        "sortBy": {
+          "progress": "By Progress",
+          "assigned": "By Assigned",
+          "completed": "By Completions"
+        },
+        "assigned": "Assigned",
+        "completed": "Completed",
+        "inProgress": "In Progress",
+        "courseProgress": "Course Progress",
+        "completedOutOf": "{{completed}}/{{assigned}} completed"
+      },
+      "risksTab": {
+        "noRisks": "No overdue or stalled tasks.",
+        "progress": "Progress: {{percent}}%",
+        "deadlineNotSet": "Deadline not set",
+        "status": "Status: {{status}}"
+      },
+      "activityTab": {
+        "noActivity": "No activity.",
+        "completedCourse": "completed",
+        "updatedCourse": "updated",
+        "courseProgress": "Progress: {{percent}}%",
+        "status": "Status: {{status}}"
+      },
+      "recentActivity": "Recent Activity"
+    },
+    "employee": {
+      "title": "My Learning",
+      "welcome": "Welcome! Continue your learning",
+      "myCourses": "My Courses",
+      "inProgress": "In Progress",
+      "completed": "Completed",
+      "assignments": "New Assignments",
+      "continueLearning": "Continue Learning",
+      "calendar": {
+        "title": "Training Calendar",
+        "subtitle": "All assigned events and trainings are displayed here.",
+        "today": "Today",
+        "noEvents": "No events",
+        "annually": "Annually",
+        "startIn": "Starts in {{minutes}} min · {{course}}"
+      },
+      "courses": {
+        "noCourses": "No courses assigned yet",
+        "contactAdmin": "Contact your administrator to assign courses",
+        "category": "Category",
+        "lessons": "{{count}} lessons",
+        "duration": "{{minutes}} min",
+        "start": "Start",
+        "continue": "Continue",
+        "repeat": "Repeat",
+        "notStarted": "Not Started",
+        "completed": "Completed",
+        "inProgress": "In Progress"
+      },
+      "errors": {
+        "notAuthorized": "User not authorized",
+        "loadError": "Error loading courses"
+      },
+      "loading": "Loading..."
+    }
+  },
+  "organizations": {
+    "title": "Organizations",
+    "create": "Create Organization",
+    "edit": "Edit Organization",
+    "delete": "Delete Organization",
+    "name": "Name",
+    "email": "Email",
+    "bin": "BIN",
+    "status": "Status",
+    "createdAt": "Created At",
+    "actions": "Actions",
+    "search": "Search organizations...",
+    "noOrganizations": "No organizations found",
+    "loading": "Loading organizations...",
+    "error": "Error loading organizations",
+    "createError": "Error creating organization",
+    "deleteError": "Error deleting organization",
+    "enterName": "Enter organization name",
+    "confirmDelete": "Are you sure you want to delete organization '{{name}}'?",
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "checkUp": {
+    "title": "Checklist",
+    "subtitle": "Detailed information about organization and training",
+    "editOrganization": "Edit Organization",
+    "organizationName": "Name",
+    "organizationEmail": "Email",
+    "organizationBin": "BIN",
+    "organizationStatus": "Status",
+    "organizationIndustry": "Industry",
+    "courses": "Courses",
+    "required": "Required",
+    "optional": "Optional",
+    "assigned": "Assigned",
+    "completed": "Completed",
+    "inProgress": "In Progress",
+    "notStarted": "Not Started",
+    "completionPercent": "Completion %",
+    "priority": "Priority",
+    "deadline": "Deadline",
+    "notes": "Notes",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "users": {
+    "title": "Users",
+    "create": "Create User",
+    "edit": "Edit",
+    "delete": "Delete",
+    "name": "Name",
+    "email": "Email",
+    "role": "Role",
+    "organization": "Organization",
+    "status": "Status",
+    "actions": "Actions",
+    "search": "Search users...",
+    "noUsers": "No users found",
+    "loading": "Loading users...",
+    "error": "Error loading users"
+  },
+  "courses": {
+    "title": "Courses",
+    "create": "Create Course",
+    "edit": "Edit",
+    "delete": "Delete",
+    "name": "Name",
+    "description": "Description",
+    "category": "Category",
+    "status": "Status",
+    "actions": "Actions",
+    "search": "Search courses...",
+    "noCourses": "No courses found",
+    "loading": "Loading courses...",
+    "error": "Error loading courses"
+  },
+  "accessRequests": {
+    "title": "Access Requests",
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "approve": "Approve",
+    "reject": "Reject",
+    "companyName": "Company Name",
+    "email": "Email",
+    "message": "Message",
+    "status": "Status",
+    "createdAt": "Created At",
+    "actions": "Actions",
+    "noRequests": "No requests",
+    "loading": "Loading requests...",
+    "error": "Error loading requests"
+  },
+  "employees": {
+    "title": "Employees",
+    "create": "Add Employee",
+    "edit": "Edit",
+    "delete": "Delete",
+    "name": "Name",
+    "email": "Email",
+    "position": "Position",
+    "status": "Status",
+    "actions": "Actions",
+    "search": "Search employees...",
+    "noEmployees": "No employees found",
+    "loading": "Loading employees...",
+    "error": "Error loading employees"
+  },
+  "assignments": {
+    "title": "Assignments",
+    "create": "Create Assignment",
+    "edit": "Edit",
+    "delete": "Delete",
+    "course": "Course",
+    "employee": "Employee",
+    "deadline": "Deadline",
+    "status": "Status",
+    "actions": "Actions",
+    "search": "Search assignments...",
+    "noAssignments": "No assignments found",
+    "loading": "Loading assignments...",
+    "error": "Error loading assignments"
+  },
+  "results": {
+    "title": "Results",
+    "course": "Course",
+    "employee": "Employee",
+    "score": "Score",
+    "completedAt": "Completed",
+    "status": "Status",
+    "search": "Search results...",
+    "noResults": "No results found",
+    "loading": "Loading results...",
+    "error": "Error loading results"
+  },
+  "schedule": {
+    "title": "Calendar",
+    "events": "Events",
+    "noEvents": "No events",
+    "loading": "Loading events...",
+    "error": "Error loading events"
+  },
+  "statistics": {
+    "title": "Statistics",
+    "overview": "Overview",
+    "employees": "Employees",
+    "courses": "Courses",
+    "completion": "Completion",
+    "loading": "Loading statistics...",
+    "error": "Error loading statistics"
+  },
+  "reports": {
+    "title": "Reports",
+    "generate": "Generate Report",
+    "type": "Report Type",
+    "period": "Period",
+    "loading": "Loading reports...",
+    "error": "Error loading reports"
+  },
+  "journals": {
+    "title": "Journals",
+    "action": "Action",
+    "user": "User",
+    "timestamp": "Timestamp",
+    "details": "Details",
+    "search": "Search journals...",
+    "noEntries": "No entries found",
+    "loading": "Loading journals...",
+    "error": "Error loading journals"
+  },
+  "industries": {
+    "title": "Industries",
+    "subtitle": "Specialized solutions for various business sectors",
+    "learnMore": "Learn More",
+    "items": {
+      "construction": {
+        "name": "Construction",
+        "description": "Occupational safety training at construction sites"
+      },
+      "oilGas": {
+        "name": "Oil & Gas",
+        "description": "Industrial safety in the oil and gas industry"
+      },
+      "transport": {
+        "name": "Transport",
+        "description": "Transportation and logistics safety"
+      },
+      "education": {
+        "name": "Education",
+        "description": "Training for teachers and administration"
+      },
+      "manufacturing": {
+        "name": "Manufacturing",
+        "description": "Safety at manufacturing facilities"
+      },
+      "government": {
+        "name": "Government",
+        "description": "Compliance for government organizations"
+      },
+      "healthcare": {
+        "name": "Healthcare",
+        "description": "Medical safety and sanitation"
+      },
+      "energy": {
+        "name": "Energy",
+        "description": "Safety in the energy sector"
+      }
+    }
+  },
+  "sa": {
+    "courses": {
+      "title": "Courses",
+      "subtitle": "Platform course management",
+      "create": "Create Course",
+      "search": "Search by name or category...",
+      "allCategories": "All Categories",
+      "noCourses": "No courses yet",
+      "notFound": "Courses not found",
+      "loading": "Loading...",
+      "error": "Error loading courses",
+      "createError": "Error creating course",
+      "deleteError": "Error deleting course",
+      "assignError": "Error assigning course",
+      "enterTitle": "Enter course title",
+      "categories": {
+        "all": "All Categories",
+        "safety": "Safety",
+        "it": "IT",
+        "construction": "Construction",
+        "medicine": "Medicine"
+      },
+      "inspectionCategories": {
+        "fireSafety": "Fire Safety",
+        "occupationalSafety": "Occupational Safety",
+        "sanitary": "Sanitary and Epidemiological Protection",
+        "antiterror": "Counter-terrorism",
+        "disability": "Disability Equipment"
+      },
+      
+      "status": {
+        "published": "Published",
+        "draft": "Draft"
+      },
+      "modals": {
+        "create": {
+          "title": "Create Course",
+          "courseTitle": "Course Title",
+          "courseTitlePlaceholder": "Enter title...",
+          "category": "Category",
+          "enterCategory": "Enter category",
+          "categoryPlaceholder": "Enter category name...",
+          "industry": "Industry",
+          "description": "Description",
+          "descriptionPlaceholder": "Enter course description...",
+          "status": "Status",
+          "creating": "Creating...",
+          "create": "Create"
+        },
+        "assign": {
+          "title": "Assign Course",
+          "assigning": "Assigning...",
+          "assign": "Assign Course"
+        },
+        "detail": {
+          "title": "Course Information",
+          "status": "Status",
+          "responsible": "Responsible",
+          "noName": "No name"
+        }
+      }
+    },
+    "courseDetail": {
+      "error": "Course not found",
+      "loadError": "Error loading course data",
+      "status": {
+        "published": "Published",
+        "draft": "Draft"
+      },
+      "modals": {
+        "editCourse": {
+          "title": "Edit Course",
+          "courseTitle": "Course Title",
+          "courseTitlePlaceholder": "Enter title...",
+          "description": "Description",
+          "descriptionPlaceholder": "Enter course description...",
+          "saving": "Saving...",
+          "save": "Save"
+        },
+        "editSection": {
+          "titleEdit": "Edit Section",
+          "titleCreate": "Create Section",
+          "sectionTitle": "Section Title",
+          "sectionTitlePlaceholder": "Enter title...",
+          "description": "Description",
+          "descriptionPlaceholder": "Enter section description...",
+          "saving": "Saving...",
+          "save": "Save",
+          "create": "Create"
+        },
+        "editVideo": {
+          "titleEdit": "Edit Video",
+          "titleCreate": "Add Video",
+          "videoTitle": "Video Title",
+          "videoTitlePlaceholder": "Enter title...",
+          "description": "Description",
+          "descriptionPlaceholder": "Enter video description...",
+          "youtubeUrl": "YouTube Link",
+          "youtubeUrlPlaceholder": "https://www.youtube.com/watch?v=...",
+          "duration": "Duration (seconds)",
+          "durationPlaceholder": "Optional",
+          "saving": "Saving...",
+          "save": "Save",
+          "create": "Add"
+        },
+        "editTest": {
+          "titleEdit": "Edit Test",
+          "titleCreate": "Create Test",
+          "testTitle": "Test Title",
+          "testTitlePlaceholder": "Enter title...",
+          "description": "Description",
+          "descriptionPlaceholder": "Enter test description...",
+          "passingScore": "Passing Score (%)",
+          "timeLimit": "Time Limit (minutes)",
+          "timeLimitPlaceholder": "Leave empty for unlimited time",
+          "questionText": "Question text...",
+          "saving": "Saving...",
+          "save": "Save",
+          "create": "Create"
+        }
+      },
+      "alerts": {
+        "enterCourseTitle": "Enter course title",
+        "saveCourseError": "Error saving course",
+        "enterVideoTitle": "Enter video title",
+        "enterYouTubeUrl": "Enter YouTube link",
+        "invalidYouTubeUrl": "Enter a valid YouTube link",
+        "saveVideoError": "Error saving video",
+        "deleteVideoError": "Error deleting video",
+        "cannotDeleteLastQuestion": "Cannot delete the last question. A test must have at least one question.",
+        "confirmDeleteQuestion": "Are you sure you want to delete this question?",
+        "selectTxtFile": "Please select a .txt file",
+        "cannotParseQuestions": "Could not parse questions from file. Check the format.",
+        "fileReadError": "Error reading file",
+        "enterTestTitle": "Enter test title",
+        "addAtLeastOneQuestion": "Add at least one question",
+        "allQuestionsMustHaveText": "All questions must have text",
+        "eachQuestionMinTwoAnswers": "Each question must have at least 2 answer options",
+        "eachQuestionMinOneCorrect": "Each question must have at least one correct answer",
+        "singleCorrectAnswerOnly": "A question with one correct answer must have only one correct option",
+        "saveTestError": "Error saving test",
+        "deleteTestError": "Error deleting test",
+        "enterSectionTitle": "Enter section title",
+        "saveSectionError": "Error saving section",
+        "confirmDeleteSection": "Are you sure you want to delete this section? All videos and tests in this section will remain but will be without a section.",
+        "deleteSectionError": "Error deleting section"
+      }
+    },
+    "users": {
+      "title": "Users",
+      "subtitle": "Manage users created by you",
+      "search": "Search by name, email or organization...",
+      "loading": "Loading...",
+      "notFound": "Nothing found",
+      "noUsers": "You haven't created any users yet",
+      "table": {
+        "name": "Name",
+        "email": "Email",
+        "organization": "Organization",
+        "role": "Role",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "roles": {
+        "superAdmin": "Super Administrator",
+        "orgAdmin": "Organization Administrator",
+        "employee": "Employee",
+        "pending": "Pending"
+      }
+    },
+    "profile": {
+      "title": "Profile",
+      "superAdmin": "Super Administrator",
+      "email": "Email:",
+      "role": "Role:",
+      "notSpecified": "Not specified"
+    },
+    "marketplace": {
+      "subtitle": "Marketplace of courses and training materials",
+      "create": "Create Item",
+      "edit": "Edit",
+      "delete": "Delete",
+      "deleting": "Deleting...",
+      "view": "View",
+      "search": "Search items...",
+      "allCategories": "All Categories",
+      "loading": "Loading...",
+      "noItems": "No items found",
+      "saving": "Saving...",
+      "noDescription": "No description",
+      "companyInfo": "Company Information",
+      "status": {
+        "active": "Active",
+        "inactive": "Inactive",
+        "draft": "Draft"
+      },
+      "form": {
+        "title": "Item Title",
+        "titlePlaceholder": "Enter item title...",
+        "description": "Description",
+        "descriptionPlaceholder": "Enter item description...",
+        "companyName": "Company Name",
+        "companyNamePlaceholder": "Enter company name...",
+        "companyDescription": "Company Description",
+        "companyDescriptionPlaceholder": "Enter company description...",
+        "price": "Price",
+        "currency": "Currency",
+        "category": "Category",
+        "noCategory": "No Category",
+        "image": "Image",
+        "status": "Status"
+      },
+      "errors": {
+        "loadError": "Error loading items",
+        "createError": "Error creating item",
+        "updateError": "Error updating item",
+        "deleteError": "Error deleting item",
+        "fillRequired": "Please fill in required fields",
+        "invalidPrice": "Price must be greater than zero"
+      },
+      "confirmDelete": "Are you sure you want to delete this item?",
+      "empty": {
+        "title": "Marketplace will be available soon",
+        "description": "This section will contain a catalog of courses and training materials."
+      }
+    }
+  },
+  "org": {
+    "employees": {
+      "title": "Employees",
+      "subtitle": "Manage employees of your organization",
+      "selectAll": "Select all",
+      "deselectAll": "Deselect all",
+      "deleteSelected": "Delete selected",
+      "deleting": "Deleting...",
+      "importFromExcel": "Import from Excel",
+      "addEmployee": "Add Employee",
+      "loading": "Loading...",
+      "noEmployees": "No employees yet",
+      "addFirstEmployee": "Add first employee",
+      "errors": {
+        "notAuthorized": "User not authorized",
+        "organizationNotFound": "Organization not found",
+        "loadError": "Error loading employees",
+        "createError": "Error creating employee",
+        "updateError": "Error updating employee",
+        "deleteError": "Error deleting",
+        "importError": "Error importing employees",
+        "unknownError": "Unknown bulk delete error"
+      },
+      "modals": {
+        "addEmployee": {
+          "title": "Add Employee",
+          "fullName": "Full Name",
+          "fullNamePlaceholder": "John Doe",
+          "email": "Email",
+          "emailPlaceholder": "employee@company.com",
+          "password": "Password",
+          "passwordPlaceholder": "Temporary password",
+          "hireDate": "Hire Date",
+          "role": "Role",
+          "roleEmployee": "Regular Employee",
+          "roleOrgAdmin": "Organization Administrator",
+          "responsibilityArea": "Responsibility Area",
+          "responsibilityAreaPlaceholder": "For example: Accounting, HR, IT, etc.",
+          "roleHint": "Organization administrator has the same rights as you and can be assigned as responsible for courses.",
+          "cancel": "Cancel",
+          "creating": "Creating...",
+          "create": "Create Employee"
+        },
+        "import": {
+          "title": "Import Employees from Excel",
+          "description": "Prepare an Excel file with columns <strong>login</strong>, <strong>email</strong>, <strong>password</strong> and <strong>hire_date</strong> (hire date). First row is headers.",
+          "hint": "We will filter incorrect rows. Only import those where all four columns are filled.",
+          "downloadTemplate": "Download Excel Template",
+          "selectFile": "Select File",
+          "fileSelected": "Selected file: {{fileName}}",
+          "totalRows": "Total rows: {{count}}",
+          "readyToImport": "Ready to import: {{count}}",
+          "needsAttention": "Need attention: {{count}}",
+          "ready": "Ready",
+          "importing": "Importing...",
+          "import": "Import Employees"
+        },
+        "details": {
+          "title": "Employee Card"
+        }
+      },
+      "actions": {
+        "edit": "Edit",
+        "delete": "Delete",
+        "selectEmployee": "Select employee {{name}}"
+      },
+      "labels": {
+        "noName": "No name",
+        "emailNotSpecified": "Email not specified",
+        "added": "Added:",
+        "hireDate": "Hire Date:",
+        "role": "Role:",
+        "orgAdmin": "Org Admin",
+        "employee": "Employee"
+      }
+    },
+    "assignments": {
+      "title": "Course Assignments",
+      "subtitle": "Assign courses to your employees (only those courses that are assigned to you)",
+      "myCourses": {
+        "title": "My Courses",
+        "noCourses": "No courses assigned to you yet",
+        "assignToEmployees": "Assign to Employees",
+        "assignResponsible": "Assign Responsible"
+      },
+      "employeeAssignments": {
+        "title": "Employee Assignments",
+        "noAssignments": "No assignments yet",
+        "allowRetake": "Test retake allowed",
+        "forbidRetake": "Forbid retake",
+        "allowRetakeAction": "Allow retake"
+      },
+      "errors": {
+        "notAuthorized": "User not authorized",
+        "organizationNotFound": "Organization not found",
+        "loadError": "Error loading data",
+        "courseNotAssigned": "This course is not assigned to you. You can only assign courses that are assigned to you.",
+        "courseExpired": "Access to this course has expired. You cannot assign expired courses.",
+        "assignError": "Error assigning course",
+        "assignSuccess": "Responsible person successfully assigned",
+        "assignResponsibleError": "Error assigning responsible person",
+        "cancelSuccess": "Assignment successfully cancelled",
+        "cancelError": "Error cancelling assignment"
+      },
+      "actions": {
+        "cancel": "Cancel",
+        "cancelling": "Cancelling...",
+        "assign": "Assign Course",
+        "assigning": "Assigning...",
+        "save": "Save",
+        "saving": "Saving..."
+      },
+      "modals": {
+        "assign": {
+          "title": "Assign Course: {{courseTitle}}"
+        }
+      },
+      "noAdmins": "Your organization has no org-admins. Create an org-admin in the \"Employees\" section.",
+      "noName": "No name"
+    },
+    "courses": {
+      "title": "My Courses",
+      "subtitle": "Courses you have access to",
+      "loading": "Loading...",
+      "noCourses": "You don't have access to any courses yet",
+      "noCoursesHint": "Contact administrator to get access",
+      "openCourse": "Open Course",
+      "accessClosed": "Access closed",
+      "expired": "Expired",
+      "errors": {
+        "notAuthorized": "User not authorized",
+        "loadError": "Error loading courses"
+      },
+      "modals": {
+        "courseInfo": {
+          "title": "Course Information",
+          "description": "Description",
+          "lessonsCount": "Lessons Count",
+          "duration": "Duration",
+          "responsible": "Responsible",
+          "noName": "No name"
+        }
+      }
+    },
+    "results": {
+      "title": "Employee Results",
+      "subtitle": "View test results and video viewing progress of your employees",
+      "loading": "Loading...",
+      "filters": {
+        "course": "Course",
+        "allCourses": "All Courses",
+        "employee": "Employee",
+        "allEmployees": "All Employees",
+        "reset": "Reset Filters"
+      },
+      "tabs": {
+        "tests": "Test Results",
+        "videos": "Video Progress"
+      },
+      "errors": {
+        "notAuthorized": "User not authorized",
+        "organizationNotFound": "Organization not found",
+        "loadError": "Error loading data"
+      }
+    },
+    "schedule": {
+      "title": "Training Calendar",
+      "subtitle": "Plan employee training, set dates, and track upcoming events.",
+      "newEvent": "New Event",
+      "errors": {
+        "notAuthorized": "User not authorized",
+        "organizationNotFound": "Organization not found",
+        "loadError": "Failed to load schedule"
+      }
+    },
+    "statistics": {
+      "title": "Employee Statistics",
+      "subtitle": "Results of tests passed by your employees",
+      "loading": "Loading statistics...",
+      "filters": {
+        "allEmployees": "All Employees",
+        "allCourses": "All Courses",
+        "reset": "Reset Filters"
+      },
+      "errors": {
+        "notAuthorized": "User not authorized",
+        "organizationNotFound": "Organization not found",
+        "loadError": "Error loading test results"
+      },
+      "actions": {
+        "retry": "Try Again"
+      }
+    },
+    "checkUp": {
+      "errors": {
+        "notAuthorized": "User not authorized",
+        "organizationNotFound": "Organization not found",
+        "loadError": "Failed to load data",
+        "saveError": "Failed to save organization data",
+        "saveDataError": "Failed to save data"
+      },
+      "search": "Search by name, category or notes...",
+      "filters": {
+        "all": "All",
+        "required": "Required",
+        "available": "Available",
+        "assigned": "Assigned",
+        "completed": "Completed",
+        "inProgress": "In Progress",
+        "notStarted": "Not Started"
+      },
+      "priorities": {
+        "high": "High",
+        "medium": "Medium",
+        "low": "Low"
+      },
+      "modals": {
+        "editOrganization": {
+          "title": "Edit Organization Information",
+          "name": "Organization Name",
+          "description": "Description",
+          "descriptionPlaceholder": "Organization description...",
+          "industry": "Industry",
+          "industryPlaceholder": "For example: Construction, IT, Medicine...",
+          "contactPerson": "Contact Person",
+          "contactPersonPlaceholder": "Full name of contact person",
+          "address": "Address",
+          "addressPlaceholder": "Full organization address",
+          "phone": "Phone",
+          "website": "Website",
+          "saving": "Saving...",
+          "save": "Save"
+        },
+        "editCourse": {
+          "title": "Edit Course Information",
+          "deadline": "Deadline",
+          "notes": "Notes",
+          "notesPlaceholder": "Additional information about the course...",
+          "saving": "Saving...",
+          "save": "Save"
+        }
+      }
+    },
+    "reports": {
+      "title": "Learning Report",
+      "subtitle": "View employee marks and confirm admission to work",
+      "loading": "Loading data...",
+      "noEntries": "No marks to display",
+      "update": "Update Data",
+      "updating": "Updating...",
+      "filters": {
+        "all": "All",
+        "pending": "Under Review",
+        "approved": "Approved",
+        "rejected": "Rejected"
+      },
+      "errors": {
+        "notAuthorized": "User not authorized",
+        "organizationNotFound": "Organization not found",
+        "loadEmployeesError": "Error loading employees",
+        "loadJournalError": "Error loading journal",
+        "loadError": "Error loading data",
+        "updateStatusError": "Error updating status",
+        "loadTestDetailsError": "Failed to load test details",
+        "loadTestError": "Error loading test details"
+      },
+      "status": {
+        "approved": "Approved for work",
+        "rejected": "Not approved",
+        "pending": "Under review"
+      },
+      "actions": {
+        "update": "Update Data",
+        "updating": "Updating...",
+        "approve": "Approve",
+        "approving": "Saving...",
+        "reject": "Reject",
+        "rejecting": "Saving...",
+        "loadDetails": "Load Details",
+        "updateDetails": "Update Details",
+        "updatingDetails": "Updating..."
+      },
+      "testResult": {
+        "passed": "Test passed",
+        "failed": "Test failed"
+      },
+      "testAnswer": {
+        "correct": "Answer correct",
+        "incorrect": "Answer incorrect"
+      },
+      "modals": {
+        "employeeInfo": {
+          "title": "Employee Information: {{name}}",
+          "test": "Test",
+          "noName": "No name",
+          "employeeInfo": "Employee Information",
+          "approvalStatus": "Work Approval Status",
+          "updated": "Updated:",
+          "course": "Course",
+          "markedAt": "Marked completion:",
+          "testResult": "Test Result",
+          "result": "Result:",
+          "completed": "Completed:",
+          "passingScore": "Passing Score:",
+          "question": "Question",
+          "correct": "Correct",
+          "selected": "Selected",
+          "close": "Close",
+          "loadDetailsHint": "Click \"Load Details\" to analyze answers.",
+          "noTestData": "Test data is missing or the employee has not yet taken the test.",
+          "loadingDetails": "Loading test details...",
+          "noTestInfo": "No test data"
+        }
+      },
+      "unknownCourse": "Unknown course"
+    },
+    "journals": {
+      "title": "Training Journals",
+      "subtitle": "Track employee marks and admission decisions",
+      "update": "Update",
+      "updating": "Updating...",
+      "filters": {
+        "all": "All",
+        "pending": "Under Review",
+        "approved": "Approved",
+        "rejected": "Rejected"
+      },
+      "status": {
+        "approved": "Approved",
+        "rejected": "Not Approved",
+        "pending": "Under Review"
+      },
+      "errors": {
+        "notAuthorized": "User not authorized",
+        "organizationNotFound": "Organization not found",
+        "loadEmployeesError": "Error loading employees",
+        "loadError": "Error loading journals"
+      }
+    },
+    "marketplace": {
+      "subtitle": "Browse and order products and services",
+      "request": "Request Item",
+      "createRequest": "Request Item",
+      "requestMessage": "Message (optional)",
+      "requestMessagePlaceholder": "Additional information about the request...",
+      "submitRequest": "Submit Request",
+      "submitting": "Submitting...",
+      "requestSuccess": "Request submitted successfully",
+      "requestError": "Error submitting request",
+      "requestStatus": {
+        "pending": "Pending",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "completed": "Completed"
+      }
+    }
+  },
+  "employee": {
+    "courses": {
+      "errors": {
+        "notAuthorized": "User not authorized",
+        "noAccess": "You do not have access to this course",
+        "accessExpired": "Access to this course has expired",
+        "notFound": "Course not found",
+        "loadError": "Error loading course data"
+      },
+      "status": {
+        "notStarted": "Not Started",
+        "inProgress": "In Progress",
+        "completed": "Completed"
+      },
+      "expires": {
+        "unlimited": "Unlimited access",
+        "expired": "Access expired",
+        "expiresToday": "Expires today",
+        "expiresTomorrow": "Expires tomorrow",
+        "expiresIn": "Expires in {{days}} {{daysText}}"
+      },
+      "actions": {
+        "start": "Start",
+        "continue": "Continue",
+        "repeat": "Repeat",
+        "startCourse": "Start Course",
+        "continueCourse": "Continue Course",
+        "repeatCourse": "Repeat Course",
+        "accessClosed": "Access closed"
+      },
+      "modals": {
+        "courseInfo": {
+          "title": "Course Information",
+          "status": "Status",
+          "published": "Published",
+          "draft": "Draft",
+          "responsible": "Responsible",
+          "noName": "No name"
+        }
+      }
+    },
+    "courseDetail": {
+      "errors": {
+        "notAuthorized": "User not authorized",
+        "noAccess": "You do not have access to this course",
+        "accessExpired": "Access to this course has expired",
+        "notFound": "Course not found",
+        "loadError": "Error loading course data"
+      },
+      "expires": {
+        "unlimited": "Unlimited access",
+        "expired": "Access expired",
+        "expiresToday": "Expires today",
+        "expiresTomorrow": "Expires tomorrow",
+        "expiresIn": "Expires in {{days}} {{daysText}}"
+      },
+      "test": {
+        "retake": "Retake Test",
+        "take": "Take Test"
+      },
+      "noName": "No name"
+    },
+    "dashboard": {
+      "errors": {
+        "notAuthorized": "User not authorized",
+        "loadError": "Error loading courses"
+      },
+      "status": {
+        "notStarted": "Not Started",
+        "inProgress": "In Progress",
+        "completed": "Completed"
+      },
+      "actions": {
+        "start": "Start",
+        "continue": "Continue",
+        "repeat": "Repeat"
+      },
+      "calendar": {
+        "startIn": "Starts in {{minutes}} min · {{course}}"
+      }
+    },
+    "journal": {
+      "errors": {
+        "notAuthorized": "User not authorized",
+        "userNotFound": "User not found",
+        "loadError": "Error loading data",
+        "markError": "Error marking course"
+      },
+      "status": {
+        "approved": "Approved for work",
+        "rejected": "Not approved",
+        "pending": "Under review"
+      },
+      "actions": {
+        "mark": "Mark",
+        "marking": "Marking..."
+      },
+      "alerts": {
+        "alreadyMarked": "This course is already marked in the journal",
+        "markSuccess": "Course successfully marked in journal!",
+        "markFailed": "Failed to mark course. Contact administrator."
+      },
+      "unknownCourse": "Unknown course"
+    },
+    "profile": {
+      "employee": "Employee",
+      "email": "Email:",
+      "notSpecified": "Not specified"
+    }
+  },
+  "test": {
+    "errors": {
+      "notAuthorized": "User not authorized",
+      "noAccess": "You do not have access to this test",
+      "notFound": "Test not found",
+      "alreadyTaken": "Test can only be taken once. Contact administrator for retake.",
+      "loadError": "Error loading test",
+      "timeExpired": "Time expired! Test will be automatically completed.",
+      "saveError": "Error saving results"
+    },
+    "alerts": {
+      "confirmSubmit": "Some questions are not answered. Are you sure you want to complete the test?"
+    },
+    "result": {
+      "completed": "Test completed!",
+      "failed": "Test completed"
+    },
+    "actions": {
+      "submit": "Complete Test",
+      "submitting": "Processing..."
+    },
+    "textscroll": {
+      "text1": "SkillPass • Employee training • Compliance • Process automation • Audit reporting"
+    }
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "logout": "Logout",
+    "login": "Login",
+    "accessRequest": "Access Request"
+  }
+}

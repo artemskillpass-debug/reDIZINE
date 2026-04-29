@@ -1,0 +1,165 @@
+/* Стили страницы питчдека — скопированы под .pitch-root, чтобы не конфликтовать с основным сайтом */
+
+.pitch-root {
+  --pitch-primary: 217 91% 53%;
+  --pitch-primary-foreground: 0 0% 100%;
+  --pitch-background: 0 0% 100%;
+  --pitch-foreground: 222 47% 11%;
+  --pitch-border: 214 32% 91%;
+  --pitch-card: 0 0% 100%;
+  /* Базовый цвет текста — гарантия читаемости на светлом фоне */
+  color: #0f172a;
+}
+
+.pitch-root p,
+.pitch-root span,
+.pitch-root li,
+.pitch-root td,
+.pitch-root th {
+  color: inherit;
+}
+
+/* Синие/тёмные блоки — белый текст */
+.pitch-root .bg-primary,
+.pitch-root .bg-primary p,
+.pitch-root .bg-primary span,
+.pitch-root .bg-primary a {
+  color: hsl(var(--pitch-primary-foreground));
+}
+
+/* Белый текст только внутри синих/тёмных блоков — задаётся точечно в секциях */
+
+.pitch-root .section-container {
+  min-height: 100vh;
+  width: 100%;
+  padding: 4rem 1.5rem;
+}
+@media (min-width: 1024px) {
+  .pitch-root .section-container {
+    padding: 5rem 4rem;
+  }
+}
+.pitch-root .section-container {
+  position: relative;
+  overflow: visible;
+}
+
+.pitch-root .section-content {
+  max-width: 80rem;
+  margin-left: auto;
+  margin-right: auto;
+  height: 100%;
+  position: relative;
+  z-index: 10;
+  /* Явный цвет текста в секциях — чтобы не наследовать белый с корня/темы */
+  color: #0f172a;
+}
+
+.pitch-root .skillpass-vertical-label {
+  position: fixed;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%) rotate(180deg);
+  background: hsl(var(--pitch-primary));
+  color: hsl(var(--pitch-primary-foreground));
+  padding: 1.5rem 0.5rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  z-index: 40;
+  writing-mode: vertical-rl;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  font-size: 0.875rem;
+}
+
+.pitch-root .nav-dot {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.3);
+  transition: all 0.3s;
+  cursor: pointer;
+}
+.pitch-root .nav-dot.active {
+  background: white;
+  transform: scale(1.25);
+}
+.pitch-root .nav-dot:hover {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.pitch-root .scroll-top-btn {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  width: 3rem;
+  height: 3rem;
+  background: hsl(var(--pitch-primary));
+  color: hsl(var(--pitch-primary-foreground));
+  border-radius: 9999px;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+  transition: all 0.3s;
+}
+.pitch-root .scroll-top-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.1);
+}
+
+@keyframes pitch-fade-in-up {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes pitch-fade-in-left {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes pitch-fade-in-right {
+  from { opacity: 0; transform: translateX(30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+.pitch-root .animate-fade-in-up {
+  animation: pitch-fade-in-up 0.6s ease-out forwards;
+}
+.pitch-root .animate-fade-in-left {
+  animation: pitch-fade-in-left 0.6s ease-out forwards;
+}
+.pitch-root .animate-fade-in-right {
+  animation: pitch-fade-in-right 0.6s ease-out forwards;
+}
+.pitch-root .skillpass-card {
+  background: hsl(var(--pitch-card));
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+  border: 1px solid hsl(var(--pitch-border) / 0.5);
+}
+.pitch-root .problem-card {
+  background: hsl(var(--pitch-card));
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  height: 100%;
+}
+.pitch-root .quote-block {
+  background: hsl(var(--pitch-card));
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+  position: relative;
+}
+.pitch-root .quote-text {
+  font-size: 1.25rem;
+  line-height: 1.75;
+  color: hsl(var(--pitch-foreground));
+}
+.pitch-root .delay-100 { animation-delay: 100ms; }
+.pitch-root .delay-200 { animation-delay: 200ms; }
+.pitch-root .delay-300 { animation-delay: 300ms; }
+.pitch-root .delay-400 { animation-delay: 400ms; }

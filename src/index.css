@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+
+@theme inline {
+  /* Палитра лендинга (#293745, фиолетовые акценты) */
+  --color-sc-navy: #293745;
+  --color-sc-muted: #4a5d6d;
+  --color-sc-soft: #e9eef6;
+  --color-sc-brand: #6633bb;
+  --color-sc-brand-hover: #552299;
+  /* Акценты для Industries / карточек */
+  --color-sc-gold: #c9a34a;
+  --color-sc-brand-soft: #f3edfa;
+}
+
+@layer base {
+  :root {
+    font-family: 'Noto Sans', system-ui, sans-serif;
+    color: var(--color-sc-muted);
+    background: #ffffff;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+  }
+
+  #root {
+    min-height: 100svh;
+    width: 100%;
+  }
+}
