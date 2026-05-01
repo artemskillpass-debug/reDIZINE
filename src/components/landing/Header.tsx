@@ -1,4 +1,5 @@
 import { type ReactNode, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import skillpassLogo from '../../assets/logo.png'
 import {
   HEADER_PRODUCT_MENU,
@@ -23,7 +24,7 @@ type ColumnGroup = {
 function ChevronDown() {
   return (
     <svg
-      className="ml-1.5 h-3.5 w-3.5 shrink-0 text-[#2f3f4f]"
+      className="ml-1.5 h-3.5 w-3.5 shrink-0 text-current"
       fill="none"
       viewBox="0 0 12 8"
       aria-hidden="true"
@@ -42,7 +43,7 @@ function ChevronDown() {
 function Chevron({ open }: { open: boolean }) {
   return (
     <svg
-      className={`ml-1.5 h-3.5 w-3.5 shrink-0 text-[#2f3f4f] transition-transform duration-200 ${
+      className={`ml-1.5 h-3.5 w-3.5 shrink-0 text-current transition-transform duration-200 ${
         open ? 'rotate-180' : ''
       }`}
       fill="none"
@@ -118,14 +119,15 @@ function MegaPanelFixed({
   children: ReactNode
 }) {
   const gutter = headerPaddingX()
+
   return (
     <div
       ref={panelRef}
-      className="fixed z-[70] w-max -translate-x-1/2 rounded-2xl border border-slate-100 bg-white shadow-2xl shadow-slate-900/10"
+      className="fixed z-[70] -translate-x-1/2 rounded-[24px] border border-[rgba(31,26,18,0.12)] bg-[#FFF4D6] shadow-[0_24px_60px_rgba(0,0,0,0.35)]"
       style={{
         top,
         left,
-        maxWidth: `min(720px, calc(100vw - ${gutter * 2}px))`,
+        width: `min(820px, calc(100vw - ${gutter * 2}px))`,
       }}
       role="dialog"
     >
@@ -153,42 +155,63 @@ export default function Header() {
     function place() {
       const node = itemWrapRefs.current[menuId]
       if (!node) return
+
       const r = node.getBoundingClientRect()
       const gutter = headerPaddingX()
       const vw = window.innerWidth
-      const maxPanelW = Math.min(720, vw - 2 * gutter)
-      const estimateHalf = maxPanelW / 2
+      const panelW = Math.min(820, vw - 2 * gutter)
+      const estimateHalf = panelW / 2
       const panel = megaPanelRef.current
       const halfW = panel ? panel.getBoundingClientRect().width / 2 : estimateHalf
       const left = clampPanelCenterX(r, halfW)
+
       setPanelPos({ top: r.bottom + 12, left })
     }
 
     place()
-    const raf = requestAnimationFrame(place)
+    let raf1 = 0
+    let raf2 = 0
+    raf1 = requestAnimationFrame(() => {
+      place()
+      raf2 = requestAnimationFrame(place)
+    })
 
     window.addEventListener('scroll', place, true)
     window.addEventListener('resize', place)
+
     return () => {
-      cancelAnimationFrame(raf)
+      cancelAnimationFrame(raf1)
+      cancelAnimationFrame(raf2)
       window.removeEventListener('scroll', place, true)
       window.removeEventListener('resize', place)
     }
   }, [open])
 
+  /** Закрытие по клику снаружи: слушатель вешаем после текущего клика (иначе открытие иногда перехватывается). Учитываем и панель — ref у fixed-узла надёжнее, чем только nav. */
   useEffect(() => {
+    if (!open) return
+
     function onDoc(e: MouseEvent) {
-      if (wrapRef.current && !wrapRef.current.contains(e.target as Node)) {
-        setOpen(null)
-      }
+      const target = e.target as Node
+      const insideNav = wrapRef.current?.contains(target)
+      const insidePanel = megaPanelRef.current?.contains(target)
+      if (insideNav || insidePanel) return
+      setOpen(null)
     }
 
-    document.addEventListener('click', onDoc)
-    return () => document.removeEventListener('click', onDoc)
-  }, [])
+    const t = window.setTimeout(() => {
+      document.addEventListener('click', onDoc, true)
+    }, 0)
+
+    return () => {
+      clearTimeout(t)
+      document.removeEventListener('click', onDoc, true)
+    }
+  }, [open])
 
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? 'hidden' : ''
+
     return () => {
       document.body.style.overflow = ''
     }
@@ -197,22 +220,27 @@ export default function Header() {
   const activeMenuItem = open ? HEADER_MENUS.find((m) => m.id === open) : undefined
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[#d8dee8] bg-white">
-      <div className="flex h-[96px] w-full items-center justify-between gap-6 px-5 sm:px-6 lg:px-8 xl:px-10">
+    <header
+      className="sticky top-0 z-50 overflow-visible border-b border-[rgba(247,183,44,0.18)] shadow-[0_12px_40px_rgba(0,0,0,0.25)]"
+      style={{
+        background: 'linear-gradient(180deg, var(--header-bg) 0%, var(--header-bg-deep) 100%)',
+      }}
+    >
+      <div className="flex h-[96px] w-full items-center justify-between gap-6 overflow-visible px-5 sm:px-6 lg:px-8 xl:px-10">
         <a href="/" className="flex shrink-0 items-center" aria-label="SkillPass home">
           <img
             src={skillpassLogo}
             alt="SkillPass"
             width={240}
             height={72}
-            className="h-[52px] w-auto object-contain sm:h-[56px]"
+            className="h-[52px] w-auto object-contain drop-shadow-[0_1px_3px_rgba(0,0,0,0.45)] sm:h-[56px]"
             decoding="async"
           />
         </a>
 
         <nav
           ref={wrapRef}
-          className="relative hidden flex-1 items-center justify-center gap-8 xl:flex"
+          className="relative hidden flex-1 items-center justify-center gap-8 overflow-visible xl:flex"
           aria-label="Main navigation"
         >
           {HEADER_MENUS.map((item) => (
@@ -226,7 +254,11 @@ export default function Header() {
             >
               <button
                 type="button"
-                className="flex items-center rounded-lg px-1 py-2 text-[18px] font-bold tracking-[-0.02em] text-[#17202f] transition hover:text-[#5c4dff]"
+                className={`flex items-center rounded-lg px-1 py-2 text-[18px] font-bold tracking-[-0.02em] transition-colors ${
+                  open === item.id
+                    ? 'text-[#F7B72C]'
+                    : 'text-white/[0.88] hover:text-[#FFD36A]'
+                }`}
                 aria-expanded={open === item.id}
                 onClick={(e) => {
                   e.stopPropagation()
@@ -239,52 +271,50 @@ export default function Header() {
             </div>
           ))}
 
-          {activeMenuItem && panelPos && (
-            <MegaPanelFixed panelRef={megaPanelRef} top={panelPos.top} left={panelPos.left}>
-              <div className="grid w-full min-w-0 grid-cols-3 gap-8 p-8">
-                {activeMenuItem.cols.map((col) => (
-                  <div key={col.heading}>
-                    <p className="mb-4 text-xs font-bold uppercase tracking-[0.16em] text-slate-400">
-                      {col.heading}
-                    </p>
+          {activeMenuItem &&
+            panelPos &&
+            createPortal(
+              <MegaPanelFixed panelRef={megaPanelRef} top={panelPos.top} left={panelPos.left}>
+                <div
+                  className="grid w-full gap-6 p-8"
+                  style={{ gridTemplateColumns: 'repeat(3, minmax(0, 1fr))' }}
+                >
+                  {activeMenuItem.cols.map((col) => (
+                    <div key={col.heading} className="min-w-0">
+                      <p className="mb-4 text-[11px] font-bold uppercase tracking-[0.14em] text-[#1F1A12]/55">
+                        {col.heading}
+                      </p>
 
-                    <ul className="space-y-2">
-                      {col.links.map((link) => (
-                        <li key={link}>
-                          <a
-                            href="#"
-                            className="block rounded-lg px-3 py-2 text-[15px] font-semibold text-[#24303f] transition hover:bg-slate-50 hover:text-[#5c4dff]"
-                          >
-                            {link}
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-              </div>
-            </MegaPanelFixed>
-          )}
-
-          <a
-            href="/customers"
-            className="rounded-lg px-1 py-2 text-[18px] font-bold tracking-[-0.02em] text-[#17202f] transition hover:text-[#5c4dff]"
-          >
-            {NAV_CUSTOMERS}
-          </a>
-
-          <a
+                      <ul className="space-y-1">
+                        {col.links.map((link) => (
+                          <li key={link}>
+                            <a
+                              href="#"
+                              className="block rounded-lg px-3 py-2 text-[14px] font-semibold leading-snug text-[#1F1A12] break-words hyphens-auto transition hover:bg-[rgba(31,26,18,0.06)] hover:text-[#F7B72C]"
+                            >
+                              {link}
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              </MegaPanelFixed>,
+              document.body
+            )}
+          {/* <a
             href="/pricing"
-            className="rounded-lg px-1 py-2 text-[18px] font-bold tracking-[-0.02em] text-[#17202f] transition hover:text-[#5c4dff]"
+            className="rounded-lg px-1 py-2 text-[18px] font-bold tracking-[-0.02em] text-white/90 transition hover:text-[#FFC400]"
           >
             {NAV_PRICING}
-          </a>
+          </a> */}
         </nav>
 
         <div className="hidden shrink-0 items-center gap-4 xl:flex">
           <button
             type="button"
-            className="flex items-center gap-2 rounded-xl px-2 py-2 text-[18px] font-medium tracking-[-0.02em] text-[#473bff] transition hover:bg-slate-50"
+            className="flex items-center gap-2 rounded-xl px-2 py-2 text-[18px] font-medium tracking-[-0.02em] text-white/[0.88] transition-colors hover:text-[#FFD36A]"
           >
             <span className="text-[18px] leading-none">🇷🇺</span>
             <span>{NAV_LANG_LABEL}</span>
@@ -293,7 +323,7 @@ export default function Header() {
 
           <a
             href="#"
-            className="inline-flex h-[48px] items-center justify-center gap-2.5 rounded-xl border border-[#cfd7e6] bg-white px-6 text-[18px] font-semibold tracking-[-0.02em] text-[#473bff] transition hover:border-[#b7c2d7] hover:bg-slate-50"
+            className="inline-flex h-[48px] items-center justify-center gap-2.5 rounded-xl border border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.08)] px-6 text-[18px] font-semibold tracking-[-0.02em] text-white transition hover:bg-[rgba(255,255,255,0.14)]"
           >
             <LoginIcon />
             {NAV_LOGIN}
@@ -301,7 +331,7 @@ export default function Header() {
 
           <a
             href="#"
-            className="inline-flex h-[48px] items-center justify-center rounded-xl bg-[#6554f7] px-8 text-[18px] font-bold tracking-[-0.02em] text-white shadow-[0_4px_10px_rgba(86,69,240,0.28)] transition hover:bg-[#5746ea]"
+            className="inline-flex h-[48px] items-center justify-center rounded-xl bg-[#F7B72C] px-8 text-[18px] font-bold tracking-[-0.02em] text-[#1F1A12] shadow-[0_10px_30px_rgba(247,183,44,0.28)] transition hover:bg-[#FFD36A]"
           >
             {NAV_SIGNUP_FREE}
           </a>
@@ -309,7 +339,7 @@ export default function Header() {
 
         <button
           type="button"
-          className="inline-flex rounded-xl p-3 text-[#24303f] transition hover:bg-slate-100 xl:hidden"
+          className="inline-flex rounded-xl p-3 text-white transition hover:bg-white/10 xl:hidden"
           aria-expanded={mobileOpen}
           aria-controls="mobile-drawer"
           onClick={() => setMobileOpen((v) => !v)}
@@ -341,14 +371,14 @@ export default function Header() {
       {mobileOpen && (
         <div
           id="mobile-drawer"
-          className="fixed inset-x-0 top-[96px] z-40 h-[calc(100vh-96px)] overflow-y-auto border-t border-slate-100 bg-white px-6 pb-10 pt-6 xl:hidden"
+          className="fixed inset-x-0 top-[96px] z-40 h-[calc(100vh-96px)] overflow-y-auto border-t border-[rgba(247,183,44,0.18)] bg-[#1F1A12] px-6 pb-10 pt-6 xl:hidden"
         >
-          <div className="space-y-1 border-b border-slate-100 pb-5">
+          <div className="space-y-1 border-b border-[rgba(255,255,255,0.1)] pb-5">
             {NAV_MOBILE_ITEMS.map((item) => (
               <a
                 key={item}
                 href={item === NAV_PRICING ? '/pricing' : item === NAV_CUSTOMERS ? '/customers' : '#'}
-                className="flex items-center justify-between rounded-xl px-3 py-4 text-xl font-bold text-[#17202f] transition hover:bg-slate-50"
+                className="flex items-center justify-between rounded-xl px-3 py-4 text-xl font-bold text-white/[0.88] transition hover:bg-white/[0.06] hover:text-[#FFD36A] active:text-[#F7B72C]"
               >
                 {item}
                 {[NAV_PRODUCT, NAV_SOLUTIONS, NAV_SUPPORT].includes(item) && <ChevronDown />}
@@ -356,7 +386,7 @@ export default function Header() {
             ))}
           </div>
 
-          <div className="mt-6 flex items-center gap-2 rounded-xl px-3 py-3 text-lg font-medium text-[#473bff]">
+          <div className="mt-6 flex items-center gap-2 rounded-xl px-3 py-3 text-lg font-medium text-white/[0.88]">
             <span className="text-xl">🇷🇺</span>
             <span>{NAV_LANG_LABEL}</span>
             <ChevronDown />
@@ -365,7 +395,7 @@ export default function Header() {
           <div className="mt-6 flex flex-col gap-3">
             <a
               href="#"
-              className="inline-flex h-14 items-center justify-center gap-3 rounded-xl border border-[#cfd7e6] bg-white text-lg font-semibold text-[#473bff]"
+              className="inline-flex h-14 items-center justify-center gap-3 rounded-xl border border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.08)] text-lg font-semibold text-white transition hover:bg-[rgba(255,255,255,0.14)]"
             >
               <LoginIcon />
               {NAV_LOGIN}
@@ -373,7 +403,7 @@ export default function Header() {
 
             <a
               href="#"
-              className="inline-flex h-14 items-center justify-center rounded-xl bg-[#6554f7] text-lg font-bold text-white shadow-[0_4px_10px_rgba(86,69,240,0.28)]"
+              className="inline-flex h-14 items-center justify-center rounded-xl bg-[#F7B72C] text-lg font-bold text-[#1F1A12] shadow-[0_10px_30px_rgba(247,183,44,0.28)] transition hover:bg-[#FFD36A]"
             >
               {NAV_SIGNUP_FREE}
             </a>

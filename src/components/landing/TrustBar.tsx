@@ -6,19 +6,10 @@ import {
   CheckCircle2,
   ClipboardList,
   Heart,
-  Shield,
+  ShieldCheck,
+  Sparkles,
   type LucideIcon,
 } from 'lucide-react'
-
-/** Тени и цвета из экспорта Stitch Material / Ethos (primary #24389c, контейнер #3f51b5). */
-const premiumShadow =
-  'shadow-[0_10px_30px_-10px_rgba(63,81,181,0.12),0_4px_6px_-2px_rgba(63,81,181,0.05)]'
-
-const SURFACE = '#f7f9fb'
-const ON_SURFACE = '#191c1e'
-const ON_SURFACE_VARIANT = '#454652'
-const PRIMARY = '#24389c'
-const PRIMARY_CONTAINER = '#3f51b5'
 
 type Feature = { title: string; body: string; icon: LucideIcon }
 
@@ -26,7 +17,7 @@ const FEATURES: Feature[] = [
   {
     title: 'Безопасность данных',
     body: 'Надежное хранение данных и контроль доступа для организаций и сотрудников.',
-    icon: Shield,
+    icon: ShieldCheck,
   },
   {
     title: 'Стабильность сервиса',
@@ -39,8 +30,8 @@ const FEATURES: Feature[] = [
     icon: Heart,
   },
   {
-    title: 'Цифровые журналы',
-    body: 'Ведение цифровых журналов вместо бумажных процессов и ручного учета.',
+    title: 'Электронные журналы',
+    body: 'Ведение электронных журналов вместо бумажных процессов и ручного учета.',
     icon: BookOpen,
   },
   {
@@ -55,6 +46,12 @@ const FEATURES: Feature[] = [
   },
 ]
 
+const TRUST_POINTS = [
+  'Защищённые данные и роли доступа',
+  'Готовность к проверкам в одном окне',
+  'Электронные журналы вместо бумаги',
+] as const
+
 const STATS = [
   { value: '10k+', label: 'Курсов пройдено' },
   { value: '99.9%', label: 'Uptime сервиса' },
@@ -64,202 +61,228 @@ const STATS = [
 
 export default function TrustBar() {
   return (
-    <div
-      className="border-b border-slate-100 font-[Inter,system-ui,sans-serif] antialiased"
-      style={{ backgroundColor: SURFACE, color: ON_SURFACE }}
-    >
-      <main className="mx-auto max-w-[77rem] space-y-16 px-5 pb-16 pt-12 md:space-y-16 md:px-12 md:pt-16 lg:px-0">
-        {/* Hero */}
-        <section className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
-          <div className="space-y-8">
-            <h1
-              className="max-w-[40ch] text-3xl font-bold leading-tight tracking-[-0.02em] md:text-[40px] md:leading-[48px]"
-              style={{ color: ON_SURFACE }}
-            >
-              Компании выбирают SkillPass за безопасность данных, стабильность сервиса и удобство для
-              сотрудников
-            </h1>
+    <section className="relative overflow-hidden border-b border-[rgba(230,168,32,0.2)] bg-sc-soft py-16 md:py-24">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute left-[-10rem] top-12 h-80 w-80 rounded-full bg-sc-brand/15 blur-3xl"
+      />
+      <div
+        aria-hidden
+        className="pointer-events-none absolute right-[-10rem] bottom-12 h-96 w-96 rounded-full bg-sc-light-yellow/25 blur-3xl"
+      />
 
-            <p
-              className="max-w-xl text-lg leading-7"
-              style={{ color: ON_SURFACE_VARIANT }}
-            >
+      <div className="relative mx-auto max-w-[77rem] space-y-20 px-5 md:px-8 md:space-y-24 lg:px-0">
+        {/* Hero */}
+        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+          <div className="space-y-6">
+            <span className="inline-flex items-center gap-2 rounded-full border border-sc-brand/20 bg-sc-brand/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-sc-brand">
+              <Sparkles size={14} strokeWidth={2.2} />
+              Доверие клиентов
+            </span>
+
+            <h2 className="max-w-[40ch] font-['Poppins',sans-serif] text-3xl font-semibold leading-tight tracking-tight text-sc-navy md:text-[40px] md:leading-[1.15]">
+              Компании выбирают SkillPass за безопасность данных, стабильность сервиса и удобство
+              для сотрудников
+            </h2>
+
+            <p className="max-w-xl text-base leading-7 text-sc-muted md:text-lg md:leading-8">
               SkillPass помогает организациям централизованно управлять обязательным обучением,
-              контролировать прохождение курсов, вести цифровые журналы и поддерживать готовность к
-              проверкам в одной удобной системе.
+              контролировать прохождение курсов, вести электронные журналы и поддерживать
+              готовность к проверкам в одной удобной системе.
             </p>
+
+            <ul className="grid gap-3 pt-1">
+              {TRUST_POINTS.map((p) => (
+                <li
+                  key={p}
+                  className="flex items-center gap-3 text-sm font-medium text-sc-navy md:text-[15px]"
+                >
+                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#FFF4D6] text-[#E6A820] ring-1 ring-[rgba(230,168,32,0.45)]">
+                    <CheckCircle2 size={15} strokeWidth={2.4} />
+                  </span>
+                  {p}
+                </li>
+              ))}
+            </ul>
           </div>
 
           {/* Right visual */}
           <div className="relative flex min-h-[440px] items-center justify-center md:min-h-[500px]">
-            <div className="absolute inset-0 scale-125 rounded-full bg-indigo-50 opacity-40 blur-3xl" />
-
             <div
-              className={`relative z-10 w-full max-w-xl rounded-3xl border border-slate-200 bg-white p-6 ${premiumShadow}`}
-            >
+              aria-hidden
+              className="absolute inset-0 scale-125 rounded-full bg-sc-brand/12 opacity-60 blur-3xl"
+            />
+
+            <div className="relative z-10 w-full max-w-xl rounded-[24px] border border-[rgba(230,168,32,0.35)] bg-white p-6 shadow-[0_20px_50px_rgba(31,26,18,0.12)] backdrop-blur md:p-7">
               <div className="mb-6 flex items-start justify-between gap-4">
-                <div>
-                  <h3 className="mt-4 text-xl font-bold tracking-[-0.01em] text-slate-950">
+                <div className="min-w-0">
+                  <p className="text-xs font-semibold uppercase tracking-wide text-sc-brand">
+                    Дашборд руководителя
+                  </p>
+                  <h3 className="mt-2 font-['Poppins',sans-serif] text-xl font-semibold leading-tight tracking-[-0.01em] text-sc-navy">
                     Контроль обязательного обучения
                   </h3>
-
-                  <p className="mt-2 max-w-md text-sm leading-6 text-slate-500">
-                    Руководитель видит статус обучения, журналы, сертификаты и готовность компании
-                    к проверке в одном окне.
+                  <p className="mt-2 text-sm leading-6 text-sc-muted">
+                    Руководитель видит статус обучения, журналы, сертификаты и готовность
+                    компании к проверке в одном окне.
                   </p>
                 </div>
 
-                <div
-                  className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl"
-                  style={{ backgroundColor: PRIMARY_CONTAINER }}
-                >
-                  <Shield className="h-6 w-6 text-white" aria-hidden strokeWidth={2} />
-                </div>
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-sc-brand/10 text-sc-brand ring-1 ring-sc-brand/15">
+                  <ShieldCheck size={22} strokeWidth={2.2} aria-hidden />
+                </span>
               </div>
 
               <div className="space-y-4">
-                <div className="rounded-2xl border border-slate-100 bg-slate-50 p-4">
-                  <div className="mb-3 flex items-center justify-between">
+                <div className="rounded-2xl border border-[rgba(230,168,32,0.25)] bg-sc-soft/80 p-4">
+                  <div className="mb-3 flex items-center justify-between gap-3">
                     <div className="flex items-center gap-3">
-                      <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-100">
-                        <ClipboardList className="h-5 w-5 text-indigo-600" aria-hidden strokeWidth={2} />
-                      </div>
-
-                      <div>
-                        <p className="text-sm font-semibold text-slate-950">
+                      <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-sc-brand/10 text-sc-brand ring-1 ring-sc-brand/15">
+                        <ClipboardList size={18} strokeWidth={2.2} aria-hidden />
+                      </span>
+                      <div className="min-w-0">
+                        <p className="text-sm font-semibold text-sc-navy">
                           Обязательное обучение
                         </p>
-                        <p className="text-xs text-slate-500">
+                        <p className="text-xs text-sc-muted">
                           47 из 50 сотрудников прошли курсы
                         </p>
                       </div>
                     </div>
-
-                    <span className="text-sm font-bold text-indigo-600">94%</span>
+                    <span className="text-sm font-bold text-sc-brand">94%</span>
                   </div>
 
-                  <div className="h-2 overflow-hidden rounded-full bg-slate-200">
+                  <div className="h-2 overflow-hidden rounded-full bg-[rgba(31,26,18,0.08)]">
                     <div
-                      className="h-full rounded-full"
-                      style={{ width: '94%', backgroundColor: PRIMARY_CONTAINER }}
+                      className="h-full rounded-full bg-gradient-to-r from-sc-brand via-sc-light-yellow to-sc-gold transition-[width] duration-500"
+                      style={{ width: '94%' }}
                     />
                   </div>
                 </div>
 
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                  <div className="rounded-2xl border border-slate-100 bg-white p-4">
-                    <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50">
-                      <BookOpen className="h-5 w-5 text-blue-600" aria-hidden strokeWidth={2} />
-                    </div>
-
-                    <p className="text-2xl font-bold text-slate-950">128</p>
-                    <p className="mt-1 text-sm text-slate-500">записей в цифровых журналах</p>
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                  <div className="rounded-2xl border border-[rgba(230,168,32,0.35)] bg-white p-4 shadow-[0_8px_24px_rgba(31,26,18,0.06)] transition hover:-translate-y-0.5 hover:border-[rgba(230,168,32,0.5)] hover:shadow-[0_12px_32px_rgba(31,26,18,0.1)]">
+                    <span className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-[#FFF4D6] text-[#E6A820] ring-1 ring-[rgba(230,168,32,0.35)]">
+                      <BookOpen size={18} strokeWidth={2.2} aria-hidden />
+                    </span>
+                    <p className="font-['Poppins',sans-serif] text-2xl font-bold text-sc-navy">
+                      128
+                    </p>
+                    <p className="mt-1 text-sm text-sc-muted">
+                      записей в электронном журнале
+                    </p>
                   </div>
 
-                  <div className="rounded-2xl border border-slate-100 bg-white p-4">
-                    <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-green-50">
-                      <Award className="h-5 w-5 text-green-600" aria-hidden strokeWidth={2} />
-                    </div>
-
-                    <p className="text-2xl font-bold text-slate-950">36</p>
-                    <p className="mt-1 text-sm text-slate-500">сертификатов сформировано</p>
+                  <div className="rounded-2xl border border-[rgba(230,168,32,0.35)] bg-white p-4 shadow-[0_8px_24px_rgba(31,26,18,0.06)] transition hover:-translate-y-0.5 hover:border-[rgba(230,168,32,0.5)] hover:shadow-[0_12px_32px_rgba(31,26,18,0.1)]">
+                    <span className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-[#FFF4D6] text-[#B7791F] ring-1 ring-[rgba(230,168,32,0.45)]">
+                      <Award size={18} strokeWidth={2.2} aria-hidden />
+                    </span>
+                    <p className="font-['Poppins',sans-serif] text-2xl font-bold text-sc-navy">
+                      36
+                    </p>
+                    <p className="mt-1 text-sm text-sc-muted">
+                      сертификатов сформировано
+                    </p>
                   </div>
                 </div>
 
-                <div className="flex items-center justify-between rounded-2xl border border-green-100 bg-green-50 p-4">
+                <div className="flex items-center justify-between gap-3 rounded-2xl border border-[rgba(230,168,32,0.45)] bg-[#FFF4D6] p-4">
                   <div className="flex items-center gap-3">
-                    <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white">
-                      <CheckCircle2
-                        className="h-6 w-6 fill-green-600 text-green-600"
-                        aria-hidden
-                        strokeWidth={2}
-                      />
-                    </div>
-
-                    <div>
-                      <p className="text-sm font-semibold text-slate-950">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white text-[#E6A820] ring-1 ring-[rgba(230,168,32,0.35)]">
+                      <CheckCircle2 size={20} strokeWidth={2.4} aria-hidden />
+                    </span>
+                    <div className="min-w-0">
+                      <p className="text-sm font-semibold text-sc-navy">
                         Компания готова к проверке
                       </p>
-                      <p className="text-xs text-slate-500">
+                      <p className="text-xs text-sc-muted">
                         Данные, журналы и сертификаты собраны
                       </p>
                     </div>
                   </div>
-
-                  <span className="rounded-full bg-white px-3 py-1 text-xs font-bold text-green-600">
+                  <span className="rounded-full bg-white px-3 py-1 text-xs font-bold text-[#B7791F] ring-1 ring-[#E6A820]/50">
                     OK
                   </span>
                 </div>
               </div>
             </div>
           </div>
-        </section>
+        </div>
 
         {/* Feature grid */}
-        <section className="space-y-12">
-          <div className="space-y-4 text-center">
-            <h2
-              className="text-2xl font-semibold tracking-[-0.01em] md:text-[32px] md:leading-10"
-              style={{ color: ON_SURFACE }}
-            >
+        <div className="space-y-12">
+          <div className="mx-auto max-w-3xl space-y-5 text-center">
+            <span className="inline-flex rounded-full border border-sc-brand/20 bg-sc-brand/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-sc-brand">
+              Возможности
+            </span>
+            <h2 className="font-['Poppins',sans-serif] text-3xl font-semibold tracking-tight text-sc-navy md:text-[40px] md:leading-[1.15]">
               Комплексное решение для вашего бизнеса
             </h2>
-
-            <div
-              className="mx-auto h-1 w-24 rounded-full"
-              style={{ backgroundColor: PRIMARY_CONTAINER }}
-            />
+            <div className="mx-auto h-1 w-20 rounded-full bg-gradient-to-r from-sc-brand to-sc-brand-hover" />
           </div>
 
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3 lg:gap-6">
             {FEATURES.map((f) => {
               const Icon = f.icon
-
               return (
-                <div
+                <article
                   key={f.title}
-                  className={`space-y-4 rounded-xl border border-slate-200 bg-white p-8 transition-transform duration-200 ease-out hover:-translate-y-0.5 ${premiumShadow}`}
+                  className="group relative overflow-hidden rounded-[24px] border border-[rgba(230,168,32,0.35)] bg-white p-6 shadow-[0_20px_50px_rgba(31,26,18,0.1)] transition-all duration-300 hover:-translate-y-1 hover:border-[rgba(230,168,32,0.55)] hover:shadow-[0_24px_55px_rgba(31,26,18,0.14)] md:p-8"
                 >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-50">
-                    <Icon className="h-8 w-8 text-indigo-600" aria-hidden strokeWidth={1.75} />
+                  <div
+                    aria-hidden
+                    className="absolute right-0 top-0 h-24 w-24 translate-x-8 -translate-y-8 rounded-full bg-sc-brand/5 transition duration-300 group-hover:bg-sc-brand/10"
+                  />
+
+                  <div className="relative">
+                    <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#FFF4D6] text-[#E6A820] ring-1 ring-[rgba(230,168,32,0.35)] transition duration-300 group-hover:scale-105 group-hover:bg-sc-brand group-hover:text-[#1F1A12] group-hover:ring-transparent">
+                      <Icon size={22} strokeWidth={2.2} aria-hidden />
+                    </span>
+
+                    <h3 className="mt-5 font-['Poppins',sans-serif] text-lg font-semibold tracking-[-0.01em] text-sc-navy md:text-xl">
+                      {f.title}
+                    </h3>
+
+                    <p className="mt-3 text-sm leading-7 text-sc-muted md:text-[15px]">
+                      {f.body}
+                    </p>
                   </div>
-
-                  <h3
-                    className="text-xl font-semibold leading-8 tracking-[-0.01em] md:text-2xl"
-                    style={{ color: ON_SURFACE }}
-                  >
-                    {f.title}
-                  </h3>
-
-                  <p className="text-base leading-6" style={{ color: ON_SURFACE_VARIANT }}>
-                    {f.body}
-                  </p>
-                </div>
+                </article>
               )
             })}
           </div>
-        </section>
+        </div>
 
         {/* Stats */}
-        <section
-          className="relative overflow-hidden rounded-3xl p-8 text-white md:p-12"
-          style={{ backgroundColor: PRIMARY }}
-        >
+        <div className="relative overflow-hidden rounded-[24px] border border-[rgba(230,168,32,0.35)] bg-gradient-to-br from-sc-light-yellow via-sc-brand to-sc-gold p-8 shadow-[0_20px_50px_rgba(31,26,18,0.14)] md:p-12">
           <div
             aria-hidden
-            className="absolute right-0 top-0 h-full w-1/3 translate-x-20 rotate-12 bg-white opacity-10"
+            className="pointer-events-none absolute left-[-6rem] top-[-6rem] h-72 w-72 rounded-full bg-white/35 blur-3xl"
+          />
+          <div
+            aria-hidden
+            className="pointer-events-none absolute right-[-6rem] bottom-[-6rem] h-72 w-72 rounded-full bg-white/20 blur-3xl"
+          />
+          <div
+            aria-hidden
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.45),transparent_50%)]"
           />
 
-          <div className="relative z-10 grid grid-cols-2 gap-8 text-center md:grid-cols-4">
+          <div className="relative grid grid-cols-2 gap-8 text-center md:grid-cols-4">
             {STATS.map((s) => (
-              <div key={s.label} className="space-y-2">
-                <p className="text-3xl font-bold md:text-4xl">{s.value}</p>
-                <p className="text-sm text-indigo-100">{s.label}</p>
+              <div
+                key={s.label}
+                className="space-y-2 transition duration-300 hover:-translate-y-0.5"
+              >
+                <p className="font-['Poppins',sans-serif] text-3xl font-bold leading-none text-[#1F1A12] md:text-4xl">
+                  {s.value}
+                </p>
+                <p className="text-sm text-[#1F1A12]/80">{s.label}</p>
               </div>
             ))}
           </div>
-        </section>
-      </main>
-    </div>
+        </div>
+      </div>
+    </section>
   )
 }

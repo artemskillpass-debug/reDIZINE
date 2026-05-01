@@ -257,7 +257,7 @@ const LogoLoop: FC<LogoLoopProps> = ({
 export default function PartnersLogoMarquee() {
   return (
     <section
-      className="border-b border-slate-100 bg-white py-10 md:py-14"
+      className="border-b border-[rgba(230,168,32,0.25)] bg-sc-soft py-10 md:py-14"
       aria-labelledby="partners-marquee-heading"
     >
       <div className="mx-auto max-w-[96rem] px-5 md:px-8 lg:px-10">
@@ -276,6 +276,7 @@ export default function PartnersLogoMarquee() {
           gap={130}
           pauseOnHover
           fadeOut
+          fadeFromClass="from-sc-soft via-sc-soft/80"
           className="mt-8 md:mt-10"
         />
       </div>

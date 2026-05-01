@@ -20,12 +20,12 @@ const featureIcons = [
 
 export default function PlatformFeatures() {
   return (
-    <section className="relative overflow-hidden border-b border-sc-soft bg-gradient-to-b from-white via-slate-50/70 to-white py-16 md:py-24">
-      <div className="pointer-events-none absolute left-1/2 top-0 h-72 w-72 -translate-x-1/2 rounded-full bg-sc-brand/10 blur-3xl" />
+    <section className="relative overflow-hidden border-b border-[rgba(230,168,32,0.2)] bg-sc-soft py-16 md:py-24">
+      <div className="pointer-events-none absolute left-1/2 top-0 h-72 w-72 -translate-x-1/2 rounded-full bg-sc-brand/15 blur-3xl" />
 
       <div className="relative mx-auto max-w-[77rem] px-5 md:px-8 lg:px-0">
         <div className="mx-auto max-w-3xl text-center">
-          <span className="inline-flex rounded-full border border-sc-brand/20 bg-sc-brand/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-sc-brand">
+          <span className="inline-flex rounded-full border border-[rgba(230,168,32,0.35)] bg-white px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-sc-navy shadow-[0_4px_20px_rgba(31,26,18,0.06)]">
             Возможности платформы
           </span>
 
@@ -45,16 +45,16 @@ export default function PlatformFeatures() {
             return (
               <article
                 key={f.title}
-                className="group relative overflow-hidden rounded-3xl border border-slate-200/70 bg-white/85 p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-sc-brand/40 hover:bg-white hover:shadow-xl md:p-8"
+                className="group relative overflow-hidden rounded-[24px] border border-[rgba(230,168,32,0.35)] bg-white p-6 shadow-[0_20px_50px_rgba(31,26,18,0.12)] transition-all duration-300 hover:-translate-y-1 hover:border-[rgba(230,168,32,0.55)] hover:shadow-[0_24px_55px_rgba(31,26,18,0.14)] md:p-8"
               >
-                <div className="absolute right-0 top-0 h-24 w-24 translate-x-8 -translate-y-8 rounded-full bg-sc-brand/5 transition duration-300 group-hover:bg-sc-brand/10" />
+                <div className="absolute right-0 top-0 h-24 w-24 translate-x-8 -translate-y-8 rounded-full bg-sc-brand/10 transition duration-300 group-hover:bg-sc-brand/15" />
 
                 <div className="relative flex items-start gap-5">
-                  <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-sc-brand/10 text-sc-brand ring-1 ring-sc-brand/15 transition duration-300 group-hover:scale-105 group-hover:bg-sc-brand group-hover:text-white">
+                  <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#FFF4D6] text-[#E6A820] ring-1 ring-[rgba(230,168,32,0.35)] transition duration-300 group-hover:scale-105 group-hover:bg-sc-brand group-hover:text-[#1F1A12] group-hover:ring-transparent">
                     <Icon size={22} strokeWidth={2.2} />
                   </span>
 
-                  <div>
+                  <div className="min-w-0">
                     <h3 className="font-['Poppins',sans-serif] text-lg font-semibold text-sc-navy md:text-xl">
                       {f.title}
                     </h3>

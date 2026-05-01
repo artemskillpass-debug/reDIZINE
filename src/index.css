@@ -1,22 +1,43 @@
 @import 'tailwindcss';
 
 @theme inline {
-  /* Палитра лендинга (#293745, фиолетовые акценты) */
-  --color-sc-navy: #293745;
-  --color-sc-muted: #4a5d6d;
-  --color-sc-soft: #e9eef6;
-  --color-sc-brand: #6633bb;
-  --color-sc-brand-hover: #552299;
-  /* Акценты для Industries / карточек */
-  --color-sc-gold: #c9a34a;
-  --color-sc-brand-soft: #f3edfa;
+  /* Тёплая палитра: жёлтый, крем, графит, золото (без красного и фиолетового акцента) */
+  --color-sc-navy: #1f1a12;
+  --color-sc-muted: #5c5248;
+  --color-sc-soft: #fff4d6;
+  --color-sc-brand: #f7b72c;
+  --color-sc-brand-hover: #e6a820;
+  --color-sc-gold: #e6a820;
+  --color-sc-brand-soft: #fff4d6;
+  --color-sc-light-yellow: #ffd36a;
+  --color-sc-cream: #fff4d6;
+  --color-sc-white: #ffffff;
 }
 
 @layer base {
   :root {
+    --color-main-yellow: #f7b72c;
+    --color-light-yellow: #ffd36a;
+    --color-cream: #fff4d6;
+    --color-white: #ffffff;
+    --color-dark: #1f1a12;
+    --color-gold: #e6a820;
+    /* Алиасы для inline-стилей (Industries и др.) */
+    --sc-brand: var(--color-main-yellow);
+    --sc-gold: var(--color-gold);
+
+    /* Шапка: тёплый графит + жёлтые акценты */
+    --header-bg: #2a241b;
+    --header-bg-deep: #1f1a12;
+    --header-text: rgba(255, 255, 255, 0.88);
+    --header-hover: #ffd36a;
+    --header-accent: #f7b72c;
+    --header-cream: #fff4d6;
+    --header-white: #ffffff;
+
     font-family: 'Noto Sans', system-ui, sans-serif;
     color: var(--color-sc-muted);
-    background: #ffffff;
+    background: var(--color-cream);
     -webkit-font-smoothing: antialiased;
   }
 
