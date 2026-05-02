@@ -56,14 +56,14 @@ export default function Hero() {
 
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2 md:gap-4">
             <a
-              href="#"
+              href="/login"
               className="inline-flex min-h-12 min-w-[10rem] items-center justify-center rounded-3xl bg-[#1F1A12] px-8 text-base font-semibold text-white shadow-[0_16px_40px_rgba(31,26,18,0.18)] transition hover:bg-[#2d261a] hover:shadow-[0_20px_48px_rgba(31,26,18,0.22)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F1A12]"
             >
               {HERO_CTA_PRIMARY}
             </a>
 
             <a
-              href="#"
+              href="/demo"
               className="inline-flex min-h-12 min-w-[10rem] items-center justify-center rounded-3xl border border-[rgba(31,26,18,0.12)] bg-white px-8 text-base font-semibold text-[#1F1A12] shadow-[0_8px_28px_rgba(31,26,18,0.07)] transition hover:border-[rgba(31,26,18,0.18)] hover:shadow-[0_12px_36px_rgba(31,26,18,0.1)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F1A12]"
             >
               {HERO_CTA_SECONDARY}

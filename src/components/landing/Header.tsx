@@ -322,7 +322,7 @@ export default function Header() {
           </button>
 
           <a
-            href="#"
+            href="/login"
             className="inline-flex h-[48px] items-center justify-center gap-2.5 rounded-xl border border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.08)] px-6 text-[18px] font-semibold tracking-[-0.02em] text-white transition hover:bg-[rgba(255,255,255,0.14)]"
           >
             <LoginIcon />
@@ -330,7 +330,7 @@ export default function Header() {
           </a>
 
           <a
-            href="#"
+            href="/demo"
             className="inline-flex h-[48px] items-center justify-center rounded-xl bg-[#F7B72C] px-8 text-[18px] font-bold tracking-[-0.02em] text-[#1F1A12] shadow-[0_10px_30px_rgba(247,183,44,0.28)] transition hover:bg-[#FFD36A]"
           >
             {NAV_SIGNUP_FREE}
@@ -394,7 +394,7 @@ export default function Header() {
 
           <div className="mt-6 flex flex-col gap-3">
             <a
-              href="#"
+              href="/login"
               className="inline-flex h-14 items-center justify-center gap-3 rounded-xl border border-[rgba(255,255,255,0.16)] bg-[rgba(255,255,255,0.08)] text-lg font-semibold text-white transition hover:bg-[rgba(255,255,255,0.14)]"
             >
               <LoginIcon />
@@ -402,7 +402,7 @@ export default function Header() {
             </a>
 
             <a
-              href="#"
+              href="/demo"
               className="inline-flex h-14 items-center justify-center rounded-xl bg-[#F7B72C] text-lg font-bold text-[#1F1A12] shadow-[0_10px_30px_rgba(247,183,44,0.28)] transition hover:bg-[#FFD36A]"
             >
               {NAV_SIGNUP_FREE}
